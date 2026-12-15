@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101329"/><stop offset="1" stop-color="#282052"/></linearGradient><linearGradient id="a"><stop stop-color="#9A8BFF"/><stop offset="1" stop-color="#63D9F2"/></linearGradient></defs>
+<rect width="1200" height="630" rx="28" fill="url(#b)"/><circle cx="1040" cy="90" r="240" fill="#917BFF" opacity=".11"/>
+<text x="76" y="100" fill="#B4A8FF" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">AI-POWERED EDUCATION</text>
+<text x="76" y="205" fill="#F7F6FF" font-family="Arial,sans-serif" font-size="72" font-weight="800">Assessly</text>
+<text x="80" y="260" fill="#CDC9ED" font-family="Arial,sans-serif" font-size="25">Assessment, built for the digital classroom.</text>
+<text x="80" y="315" fill="#A8A2D0" font-family="Arial,sans-serif" font-size="20">Create • Schedule • Evaluate • Learn</text>
+<g transform="translate(660 76)">
+<rect width="460" height="475" rx="24" fill="#F8F7FF"/><rect width="460" height="62" rx="24" fill="#EEECFA"/><path d="M0 42H460V62H0Z" fill="#EEECFA"/><text x="28" y="39" fill="#43366F" font-family="Arial,sans-serif" font-size="17" font-weight="800">ASSESSLY / EXAM ROOM</text>
+<rect x="25" y="90" width="410" height="72" rx="13" fill="#E9E5FF"/><text x="47" y="118" fill="#796AB6" font-family="Arial,sans-serif" font-size="12" font-weight="700">QUESTION 04 / 20</text><text x="47" y="145" fill="#2B2451" font-family="Arial,sans-serif" font-size="18" font-weight="700">Choose the correct answer</text>
+<text x="28" y="204" fill="#39325E" font-family="Arial,sans-serif" font-size="17" font-weight="700">Which option best describes a component?</text>
+<g font-family="Arial,sans-serif" font-size="15"><rect x="25" y="230" width="410" height="48" rx="10" fill="#F3F1FA" stroke="#E5E1F4"/><circle cx="52" cy="254" r="10" fill="#DAD5EF"/><text x="78" y="260" fill="#534C75">A reusable unit of interface</text><rect x="25" y="291" width="410" height="48" rx="10" fill="#E8F7F5" stroke="#61CFC4" stroke-width="2"/><circle cx="52" cy="315" r="10" fill="#55C8BE"/><text x="78" y="321" fill="#245D5D" font-weight="700">A piece of application UI</text><rect x="25" y="352" width="410" height="48" rx="10" fill="#F3F1FA" stroke="#E5E1F4"/><circle cx="52" cy="376" r="10" fill="#DAD5EF"/><text x="78" y="382" fill="#534C75">A database connection</text></g>
+<rect x="25" y="420" width="410" height="30" rx="15" fill="#E9E5F8"/><rect x="25" y="420" width="164" height="30" rx="15" fill="url(#a)"/><text x="25" y="469" fill="#756B9C" font-family="Arial,sans-serif" font-size="12">Progress saved automatically</text>
+</g>
+<rect x="78" y="405" width="185" height="42" rx="21" fill="url(#a)"/><text x="170" y="432" text-anchor="middle" fill="#17142E" font-family="Arial,sans-serif" font-size="15" font-weight="800">AI QUESTION IMPORT</text>
+</svg>
