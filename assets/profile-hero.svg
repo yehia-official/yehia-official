@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+<title id="title">Yehia Mohammed — Frontend Engineer and AI Product Builder</title>
+<desc id="desc">A dark, modern technology portfolio banner with cyan and violet accents and a stylized product interface.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080D19"/><stop offset=".55" stop-color="#10172B"/><stop offset="1" stop-color="#101C2D"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#72E4FF"/><stop offset=".55" stop-color="#7C91FF"/><stop offset="1" stop-color="#9C7BFF"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#19243B"/><stop offset="1" stop-color="#111B2D"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#597CFF" stop-opacity=".35"/><stop offset="1" stop-color="#597CFF" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8FA6D6" stroke-opacity=".09" stroke-width="1"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="36"/></filter>
+</defs>
+<rect width="1600" height="500" rx="30" fill="url(#bg)"/>
+<rect width="1600" height="500" rx="30" fill="url(#grid)"/>
+<ellipse cx="1260" cy="210" rx="330" ry="270" fill="url(#glow)" filter="url(#blur)"/>
+<circle cx="1450" cy="80" r="3" fill="#75E4FF"/><circle cx="1380" cy="410" r="4" fill="#9B8CFF"/><circle cx="1050" cy="70" r="2" fill="#75E4FF"/>
+<rect x="84" y="72" width="7" height="66" rx="3.5" fill="url(#accent)"/>
+<text x="120" y="105" fill="#8EA4C7" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="5">BUILD • SHIP • TEACH</text>
+<text x="112" y="205" fill="#F4F7FF" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="800" letter-spacing="-2">Yehia Mohammed</text>
+<text x="116" y="260" fill="#A9C7F2" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600">Frontend Engineer  /  AI Product Builder</text>
+<text x="116" y="308" fill="#D1D9EA" font-family="Arial,Helvetica,sans-serif" font-size="21">Turning ideas into dependable digital products.</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">
+  <rect x="116" y="360" width="150" height="40" rx="20" fill="#1C2C48" stroke="#385579"/><text x="191" y="385" fill="#BFEFFF" text-anchor="middle">REACT / NEXT.JS</text>
+  <rect x="280" y="360" width="132" height="40" rx="20" fill="#1C2C48" stroke="#385579"/><text x="346" y="385" fill="#C7CFFF" text-anchor="middle">AI &amp; AUTOMATION</text>
+  <rect x="426" y="360" width="125" height="40" rx="20" fill="#1C2C48" stroke="#385579"/><text x="488" y="385" fill="#C7F7E8" text-anchor="middle">TECH LEADERSHIP</text>
+</g>
+<g transform="translate(930 72)">
+  <rect x="0" y="0" width="550" height="350" rx="22" fill="#070D18" stroke="#536A91" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M0 54H550" stroke="#30425F"/>
+  <circle cx="28" cy="27" r="6" fill="#FF6D79"/><circle cx="50" cy="27" r="6" fill="#F6C76A"/><circle cx="72" cy="27" r="6" fill="#65D6A6"/>
+  <text x="108" y="33" fill="#8196B9" font-family="monospace" font-size="13">product-lab / overview.tsx</text>
+  <rect x="28" y="82" width="220" height="238" rx="14" fill="url(#panel)" stroke="#2D4163"/>
+  <text x="50" y="115" fill="#91A6C9" font-family="monospace" font-size="12">SYSTEM STATUS</text>
+  <circle cx="63" cy="157" r="7" fill="#54D6A5"/><text x="82" y="162" fill="#E3ECFC" font-family="Arial,sans-serif" font-size="17" font-weight="700">All systems go</text>
+  <path d="M50 188H220" stroke="#30415E"/><text x="50" y="220" fill="#8DA2C4" font-family="monospace" font-size="12">DEPLOYMENTS</text>
+  <text x="50" y="258" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="30" font-weight="800">03</text>
+  <text x="50" y="287" fill="#7E95B9" font-family="monospace" font-size="11">PRODUCTS IN FOCUS</text>
+  <rect x="270" y="82" width="252" height="104" rx="14" fill="url(#panel)" stroke="#2D4163"/>
+  <text x="292" y="110" fill="#8DA2C4" font-family="monospace" font-size="12">BUILDING</text>
+  <text x="292" y="144" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="22" font-weight="700">Real-world software</text>
+  <rect x="270" y="202" width="252" height="118" rx="14" fill="#141E33" stroke="#2D4163"/>
+  <g font-family="monospace" font-size="13">
+    <text x="292" y="234" fill="#8FA5C8">const</text><text x="337" y="234" fill="#8CDFFF">impact</text><text x="389" y="234" fill="#C8D5EC">=</text><text x="406" y="234" fill="#9DDBB5">build()</text>
+    <text x="292" y="264" fill="#9DDBB5">ship</text><text x="328" y="264" fill="#C8D5EC">.</text><text x="337" y="264" fill="#8CDFFF">learn</text><text x="382" y="264" fill="#C8D5EC">()</text>
+    <text x="292" y="294" fill="#7F91AF">// keep making it better</text>
+  </g>
+</g>
+</svg>
