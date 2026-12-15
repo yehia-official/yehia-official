@@ -119,6 +119,7 @@ A few projects that show the kind of problems I like working on — from operati
 | [AI Agent Developer Roadmap 2026](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | A 25-stage, project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. |
 | [GDGC HTML Course 2026](https://github.com/yehia-official/GDGC-2026) · [Live course](https://gdgc-2026.vercel.app) | A browser-based HTML course with four parts, a consolidated reference, and practical exercises. |
 | [TypeScript Bootcamp](https://github.com/yehia-official/TypeScript-Bootcamp-Elzero) | A structured archive of TypeScript bootcamp assignments and practice. |
+| [FormPulse Enterprise Prototype](https://github.com/yehia-official/hi) | A front-end prototype for branded client intake forms, questionnaire flows, and an admin-style client directory. Demo data only; no production authentication or persistence. |
 
 
 
