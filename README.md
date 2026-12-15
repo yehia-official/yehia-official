@@ -141,10 +141,6 @@ A few projects that show the kind of problems I like working on — from operati
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yehia-official&layout=compact&hide_border=true&bg_color=0B1020&title_color=72E4FF&text_color=C8D4E8" alt="Most used programming languages"/>
 </div>
 
-<div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yehia-official&bg_color=0B1020&color=C8D4E8&line=72E4FF&point=9C8BFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
-</div>
-
 ## Let's connect
 
 <div align="center">
