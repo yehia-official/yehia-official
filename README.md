@@ -1,154 +1,165 @@
 <div align="center">
 
-<p align="center">
-  <a href="https://github.com/user-attachments/assets/d8397c20-b81a-4d9f-bb05-0b31d56de0c4">
-    <img
-      src="https://github.com/user-attachments/assets/c4f92d42-66c6-4a91-9124-30902b151ca5"
-      alt="Geno demo"
-      width="100%"
-      style="border-radius:16px;"
-    />
-  </a>
-</p>
+<img src="./assets/profile-hero.svg" width="100%" alt="Yehia Mohammed — Frontend Engineer and AI Product Builder"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=700&color=00F0FF&center=true&vCenter=true&width=850&lines=Frontend+Engineer+%7C+AI+Product+Builder;Building+with+React+%2B+Next.js+%2B+TypeScript;AI+Education+%7C+Practical+Automation;Technical+Leader+%40+GDG+on+Campus+Al-Azhar;%D8%A7%D8%B3%D8%AA%D9%85%D8%AA%D8%B9+%D8%A8%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A9+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+<br/>
 
-<p>
-  <strong>Yehia Mohammed</strong><br/>
-  Frontend Engineer · AI Product Builder · Technical Leader
-</p>
+<a href="https://www.linkedin.com/in/yehia-mohammed-1518a1222/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:yahiamohammedyup@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/yehia-official"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<p>
-  I enjoy taking ideas from a rough sketch to products people can actually use.
-  I work across web engineering, AI-powered tools, automation, and tech education.
-</p>
+<br/><br/>
 
-<p>
-  <a href="https://www.linkedin.com/in/yehia-mohammed-1518a1222/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:yahiamohammedyup@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/yehia-official">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+<img src="https://img.shields.io/github/followers/yehia-official?style=flat-square&logo=github&label=FOLLOWERS&color=72E4FF" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/yehia-official?style=flat-square&logo=github&label=STARS&color=9C8BFF" alt="GitHub stars"/>
+<img src="https://komarev.com/ghpvc/?username=yehia-official&style=flat-square&color=263855&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## About me
+<div align="center">
 
-I'm a frontend engineer who likes working on the parts that make a product useful: the interface, the flows behind it, and the details that keep it reliable.
+[ **Selected Work** ](#selected-work)　·　[ **Tech Stack** ](#toolkit)　·　[ **GitHub Activity** ](#github-activity)　·　[ **Connect** ](#lets-connect)
 
-- **Web engineering:** React, Next.js, TypeScript, and full-stack product development.
-- **AI & automation:** Building AI-assisted tools and workflows with Genkit, LLMs, and n8n.
-- **Community:** Technical Leader at **GDG on Campus Al-Azhar**.
-- **Education:** Co-founder of **Spark AI Bootcamp**, helping Arabic-speaking students learn AI through practical work.
+</div>
+
+## Who I am
+
+I'm a frontend engineer and AI product builder who enjoys taking an idea all the way to a working product — shaping the experience, connecting the systems behind it, and making sure the result is useful beyond a demo.
+
+My work sits at the intersection of **web engineering, AI-powered products, automation, and technical education**.
+
+- **Product engineering** — React, Next.js, TypeScript, and full-stack application development.
+- **AI & automation** — practical AI features, LLM workflows, and automation with tools such as Google Genkit and n8n.
+- **Community leadership** — Technical Leader at **GDG on Campus Al-Azhar**.
+- **Tech education** — Co-founder of **Spark AI Bootcamp**, focused on practical AI learning for Arabic-speaking students.
 
 ## Selected work
 
-These are the projects I’d rather show than a long list of small experiments.
+A few projects that show the kind of problems I like working on — from operational systems to AI-powered workflows and developer tools.
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎟️ GDGOC Opening 2027</h3>
-      <p>An event registration and ticketing platform built for GDG on Campus Al-Azhar. It handles registration, payment review, QR ticket generation, email delivery, and single-use event check-in.</p>
-      <p><strong>Engineering highlights</strong><br/>
-      Role-based admin access, protected sessions, rate limiting, audit logs, payment-proof handling, and a self-test suite covering 146 checks.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle</code> <code>QR</code></p>
-      <a href="https://www.gdgcalazhar.com/opening2027"><strong>Live project ↗</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 Mini Tharwat</h3>
-      <p>A bilingual, Arabic-first website and operations dashboard for a career-development and HR services company.</p>
-      <p><strong>What it supports</strong><br/>
-      Programmes, applications, lead capture, services, projects, stories, FAQs, and role-based admin workflows.</p>
-      <p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle</code></p>
-      <a href="https://mini-tharwat-v2.vercel.app"><strong>Live website ↗</strong></a>
-      &nbsp;·&nbsp;
-      <a href="https://www.linkedin.com/company/mini-tharwat"><strong>Company ↗</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📝 Assessly <sub>(formerly Quizzy)</sub></h3>
-      <p>An academic assessment platform with separate student, teacher, and admin experiences.</p>
-      <p><strong>What it includes</strong><br/>
-      Timed exams, scheduling, question banks, student results, role-based access, and AI-assisted question importing with Google Genkit.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> <code>Genkit</code> <code>Zustand</code></p>
-      <a href="https://quizzy-hxi6.vercel.app"><strong>Open app ↗</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 AI Creator Operating System</h3>
-      <p>A self-hosted n8n workflow that researches content opportunities and turns the strongest one into a ready-to-use content pack.</p>
-      <p><strong>Pipeline</strong><br/>
-      9 research sources, AI ranking with fallback, 9 content formats, 6 storage destinations, daily reports, and failure alerts.</p>
-      <p><code>n8n</code> <code>AI Workflows</code> <code>APIs</code> <code>Automation</code></p>
-      <a href="https://github.com/yehia-official/Ai-creator-operating-system"><strong>Source code ↗</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗺️ ERD Craft</h3>
-      <p>A visual database designer for creating, editing, and sharing entity-relationship diagrams directly in the browser.</p>
-      <p><strong>Useful features</strong><br/>
-      Drag-and-drop tables, relationship editing, SQL import/export, shareable URLs, PNG/JSON export, undo/redo, and auto-save.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>SVG</code> <code>Canvas API</code></p>
-      <a href="https://erd-craft.vercel.app/"><strong>Try ERD Craft ↗</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🇩🇪 German AI Learning Assistant</h3>
-      <p>An AI-powered practice tool for German learners, from A1 to B2.</p>
-      <p><strong>Practice with</strong><br/>
-      Role-play conversations, sentence correction, grammar explanations, vocabulary, and level-aware exercises.</p>
-      <p><code>JavaScript</code> <code>Tailwind CSS</code> <code>Gemini API</code></p>
-      <a href="https://german-assistant-ai.netlify.app/"><strong>Try the assistant ↗</strong></a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.gdgcalazhar.com/opening2027">
+<img src="./assets/project-opening.svg" width="100%" alt="GDGOC Opening — event registration and ticketing platform"/>
+</a>
+<h3>01 / GDGOC Opening 2027</h3>
+<p><strong>Event Registration &amp; Ticketing Platform</strong></p>
+<p>Built for the GDG on Campus Al-Azhar opening event. Covers the attendee journey from registration and payment review to QR ticket delivery and event-day check-in.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle</code></p>
+<p><strong>Engineering details:</strong> protected admin sessions, role-based access, rate limiting, audit logs, payment-proof handling, and a self-test suite with 146 checks.</p>
+<p><a href="https://www.gdgcalazhar.com/opening2027"><strong>↗ Explore live platform</strong></a>　·　<sub>Source code: private</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://mini-tharwat-v2.vercel.app">
+<img src="./assets/project-mini-tharwat.svg" width="100%" alt="Mini Tharwat — career development business platform"/>
+</a>
+<h3>02 / Mini Tharwat</h3>
+<p><strong>Career Development &amp; HR Platform</strong></p>
+<p>A bilingual, Arabic-first company website connected to an operations dashboard for programmes, applications, inquiries, services, projects, and graduate stories.</p>
+<p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle</code></p>
+<p><strong>Engineering details:</strong> RTL experience, role-based dashboard permissions, lead management, content management, and optional notifications.</p>
+<p><a href="https://mini-tharwat-v2.vercel.app"><strong>↗ Visit live website</strong></a>　·　<sub>Source code: private</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://quizzy-hxi6.vercel.app">
+<img src="./assets/project-assessly.svg" width="100%" alt="Assessly — AI-powered academic assessment platform"/>
+</a>
+<h3>03 / Assessly <sub>(formerly Quizzy)</sub></h3>
+<p><strong>AI-Powered Assessment Platform</strong></p>
+<p>An academic assessment product with dedicated student, teacher, and admin experiences — from creating and scheduling exams to taking assessments and reviewing results.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> <code>Google Genkit</code></p>
+<p><strong>Engineering details:</strong> role-based access, timed exams, question banks, progress saving, analytics, and AI-assisted question importing.</p>
+<p><a href="https://quizzy-hxi6.vercel.app"><strong>↗ Open application</strong></a>　·　<sub>Source code: private</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/yehia-official/Ai-creator-operating-system">
+<img src="./assets/project-ai-creator.svg" width="100%" alt="AI Creator Operating System — automated content workflow"/>
+</a>
+<h3>04 / AI Creator Operating System</h3>
+<p><strong>Automated Research-to-Content Workflow</strong></p>
+<p>A self-hosted n8n system that finds content opportunities, ranks them with AI, generates a multi-format content pack, distributes outputs, and reports workflow health.</p>
+<p><code>n8n</code> <code>LLMs</code> <code>APIs</code> <code>Automation</code></p>
+<p><strong>Pipeline:</strong> 9 research sources, 40 workflow modules, 9 content formats, and 6 storage destinations.</p>
+<p><a href="https://github.com/yehia-official/Ai-creator-operating-system"><strong>↗ Explore source &amp; architecture</strong></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://erd-craft.vercel.app/">
+<img src="./assets/project-erd-craft.svg" width="100%" alt="ERD Craft — visual database designer"/>
+</a>
+<h3>05 / ERD Craft</h3>
+<p><strong>Visual Database Designer</strong></p>
+<p>A browser-based tool for designing and sharing entity-relationship diagrams without an account or backend.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>SVG</code> <code>Canvas API</code></p>
+<p><strong>Useful features:</strong> drag-and-drop tables, relationship editing, SQL import/export, shareable URLs, PNG/JSON export, undo/redo, and auto-save.</p>
+<p><a href="https://erd-craft.vercel.app/"><strong>↗ Try ERD Craft</strong></a>　·　<a href="https://github.com/yehia-official/ERD-Craft"><strong>Source code</strong></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Beyond the code</h3>
+<p><strong>Community, learning, and product thinking</strong></p>
+<p>I also work on making technology easier to understand and more practical to apply — through GDG on Campus Al-Azhar and Spark AI Bootcamp.</p>
+<p>That means building learning experiences, helping teams move from an idea to execution, and sharing what I learn along the way.</p>
+<p><a href="https://www.linkedin.com/in/yehia-mohammed-1518a1222/"><strong>↗ More about my work</strong></a></p>
+</td>
+</tr>
 </table>
 
-## What I'm focused on
-
-- Shipping useful products and improving them through real usage.
-- Building AI features and automations that solve clear problems.
-- Making AI easier to learn and apply for Arabic-speaking students.
-- Helping developer communities turn ideas into working projects.
-
-## Tech I work with
+## Toolkit
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,html,css,tailwind,nodejs,postgres,firebase,git,github,vercel,figma&theme=dark" alt="Technologies"/>
+**Languages &amp; Core**
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,cpp,py&theme=dark" alt="Languages and core technologies"/>
+
+**Frontend &amp; Product Development**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" alt="Frontend technologies"/>
+
+**Backend, Data &amp; Delivery**
+
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,firebase,mongodb,vercel,git,github&theme=dark" alt="Backend and tools"/>
+
+<br/>
 
 <img src="https://img.shields.io/badge/AI-Google%20Genkit-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Genkit"/>
 <img src="https://img.shields.io/badge/Automation-n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+<img src="https://img.shields.io/badge/Database-Drizzle%20ORM-C5F74F?style=for-the-badge" alt="Drizzle ORM"/>
 
+</div>
+
+## GitHub activity
+
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=yehia-official&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&bg_color=0B1020&title_color=72E4FF&text_color=C8D4E8&icon_color=9C8BFF" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yehia-official&layout=compact&hide_border=true&bg_color=0B1020&title_color=72E4FF&text_color=C8D4E8" alt="Most used programming languages"/>
+</div>
+
+<div align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yehia-official&bg_color=0B1020&color=C8D4E8&line=72E4FF&point=9C8BFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 </div>
 
 ## Let's connect
 
-I'm always glad to connect with people building useful products, working on AI education, or growing developer communities.
-
 <div align="center">
 
-<a href="https://www.linkedin.com/in/yehia-mohammed-1518a1222/">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:yahiamohammedyup@gmail.com">
-  <img src="https://img.shields.io/badge/Send_me_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+**Have a product idea, an AI initiative, or a project worth building?**
+
+I'm open to meeting people who care about thoughtful engineering and useful technology.
+
+<a href="https://www.linkedin.com/in/yehia-mohammed-1518a1222/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="mailto:yahiamohammedyup@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/></a>
 
 <br/><br/>
+
 <sub>استمتع بالرحلة 🚀</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:72E4FF,50:7C91FF,100:9C7BFF&height=120&section=footer" width="100%" alt="Portfolio footer"/>
 
 </div>
