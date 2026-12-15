@@ -116,7 +116,6 @@ A few projects that show the kind of problems I like working on — from operati
 | Project | What it is |
 |---|---|
 | [Python Prep](https://github.com/yehia-official/Python-Prep) · [Live demo](https://python-prep.netlify.app/) | A bilingual Python learning platform with 45 lessons, quizzes, and AI-assisted learning feedback. |
-| [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system) | A self-hosted n8n content system with structural workflow validation and automated tests. |
 | [Yehia Tech Hub](https://github.com/yehia-official/youtube) | An Arabic-first Next.js site for programming education, courses, articles, videos, and developer resources. |
 | [AI Agent Developer Roadmap 2026](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | A 25-stage, project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. |
 | [GDGC HTML Course 2026](https://github.com/yehia-official/GDGC-2026) · [Live course](https://gdgc-2026.vercel.app) | A browser-based HTML course with four parts, a consolidated reference, and practical exercises. |
