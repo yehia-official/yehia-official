@@ -116,11 +116,11 @@ A few projects that show the kind of problems I like working on — from operati
 | Project | What it is |
 |---|---|
 | [Python Prep](https://github.com/yehia-official/Python-Prep) · [Live demo](https://python-prep.netlify.app/) | A bilingual Python learning platform with 45 lessons, quizzes, and AI-assisted learning feedback. |
+| [Yehia Tech Hub](https://github.com/yehia-official/youtube) | An Arabic-first Next.js site for programming education, courses, articles, videos, and developer resources. |
 | [AI Agent Developer Roadmap 2026](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | A 25-stage, project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. |
 | [GDGC HTML Course 2026](https://github.com/yehia-official/GDGC-2026) · [Live course](https://gdgc-2026.vercel.app) | A browser-based HTML course with four parts, a consolidated reference, and practical exercises. |
 | [TypeScript Bootcamp](https://github.com/yehia-official/TypeScript-Bootcamp-Elzero) | A structured archive of TypeScript bootcamp assignments and practice. |
-| [FormPulse Enterprise Prototype](https://github.com/yehia-official/hi) | A front-end prototype for branded client intake forms, questionnaire flows, and an admin-style client directory. Demo data only; no production authentication or persistence. |
-
+| [FormPulse Enterprise Prototype](https://github.com/yehia-official/hi) | A front-end prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
 
 
 ## Engineering improvements in my projects
@@ -129,8 +129,10 @@ These are changes made inside repositories I maintain:
 
 | Project | Engineering work |
 |---|---|
-| [Python Prep](https://github.com/yehia-official/Python-Prep) | Normalized Arabic and English curriculum levels, added curriculum regression validation, and introduced TypeScript CI. [PR #1](https://github.com/yehia-official/Python-Prep/pull/1) · [PR #2](https://github.com/yehia-official/Python-Prep/pull/2) |
-| [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system) | Added structural validation for exported n8n workflows and automated checks in GitHub Actions. [Implementation](https://github.com/yehia-official/Ai-creator-operating-system/commit/8fdac793b1bf44ede8021e308b7b6a8a9df0842c) |
+| [Python Prep](https://github.com/yehia-official/Python-Prep) | Normalized Arabic and English curriculum levels, added curriculum regression validation, enforced TypeScript-safe Next.js 15 routes, and added a production build gate. [PR #1](https://github.com/yehia-official/Python-Prep/pull/1) · [PR #2](https://github.com/yehia-official/Python-Prep/pull/2) · [PR #3](https://github.com/yehia-official/Python-Prep/pull/3) |
+| [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system) | Added exported-workflow structural validation and 10 unit tests for malformed graphs, duplicate IDs, credentials, and invalid connections. [PR #2](https://github.com/yehia-official/Ai-creator-operating-system/pull/2) |
+| [Yehia Tech Hub](https://github.com/yehia-official/youtube) | Removed the production-build TypeScript bypass, fixed Next.js 15 dynamic article params, and added build verification to CI. [PR #2](https://github.com/yehia-official/youtube/pull/2) |
+| [FormPulse](https://github.com/yehia-official/hi) | Hardened static-file path handling against traversal and symlink escapes; added 7 security regression tests and Node.js 22/24 CI. [PR #1](https://github.com/yehia-official/hi/pull/1) |
 | [AI Agent Developer Roadmap](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | Added contribution guidelines, focused issue forms, and a pull request template. [Implementation](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026/commit/022eb0ec3d76c7502e9587d6db10c5fecc1e4e69) |
 
 ## External open-source work
