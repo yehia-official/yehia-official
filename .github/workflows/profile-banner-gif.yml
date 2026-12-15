@@ -1,0 +1,50 @@
+name: Generate profile banner GIF
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "assets/profile-hero.svg"
+      - "scripts/generate_profile_gif.py"
+      - ".github/workflows/profile-banner-gif.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-banner:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libcairo2
+          python -m pip install --upgrade pip
+          python -m pip install Pillow CairoSVG
+
+      - name: Generate animated banner
+        run: python scripts/generate_profile_gif.py
+
+      - name: Commit generated GIF
+        run: |
+          if git diff --quiet -- assets/profile-hero.gif; then
+            echo "Animated banner is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile-hero.gif
+          git commit -m "Generate animated profile banner"
+          git push origin HEAD:main
