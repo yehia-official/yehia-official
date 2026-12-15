@@ -1,47 +1,123 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
-<title id="title">Yehia Mohammed — Frontend Engineer and AI Product Builder</title>
-<desc id="desc">A dark, modern technology portfolio banner with cyan and violet accents and a stylized product interface.</desc>
+<title id="title">Yehia Mohammed — Software Engineer, AI Product Builder and Tech Educator</title>
+<desc id="desc">A distinctive dark editorial technology banner with a bold personal identity, subtle technical grid, and a connected product-building system visualization.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080D19"/><stop offset=".55" stop-color="#10172B"/><stop offset="1" stop-color="#101C2D"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#72E4FF"/><stop offset=".55" stop-color="#7C91FF"/><stop offset="1" stop-color="#9C7BFF"/></linearGradient>
-  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#19243B"/><stop offset="1" stop-color="#111B2D"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#597CFF" stop-opacity=".35"/><stop offset="1" stop-color="#597CFF" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8FA6D6" stroke-opacity=".09" stroke-width="1"/></pattern>
-  <filter id="blur"><feGaussianBlur stdDeviation="36"/></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#080D17"/><stop offset=".58" stop-color="#101827"/><stop offset="1" stop-color="#0B1420"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8EF0D0"/><stop offset=".52" stop-color="#69D8FF"/><stop offset="1" stop-color="#A99AFF"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1A2A3D"/><stop offset="1" stop-color="#111D2D"/>
+  </linearGradient>
+  <radialGradient id="aura">
+    <stop offset="0" stop-color="#54D7D0" stop-opacity=".22"/><stop offset="1" stop-color="#54D7D0" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#9BB6D4" stroke-opacity=".055" stroke-width="1"/>
+  </pattern>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="32"/>
+  </filter>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000814" flood-opacity=".42"/>
+  </filter>
 </defs>
-<rect width="1600" height="500" rx="30" fill="url(#bg)"/>
-<rect width="1600" height="500" rx="30" fill="url(#grid)"/>
-<ellipse cx="1260" cy="210" rx="330" ry="270" fill="url(#glow)" filter="url(#blur)"/>
-<circle cx="1450" cy="80" r="3" fill="#75E4FF"/><circle cx="1380" cy="410" r="4" fill="#9B8CFF"/><circle cx="1050" cy="70" r="2" fill="#75E4FF"/>
-<rect x="84" y="72" width="7" height="66" rx="3.5" fill="url(#accent)"/>
-<text x="120" y="105" fill="#8EA4C7" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="5">BUILD • SHIP • TEACH</text>
-<text x="112" y="205" fill="#F4F7FF" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="800" letter-spacing="-2">Yehia Mohammed</text>
-<text x="116" y="260" fill="#A9C7F2" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600">Frontend Engineer  /  AI Product Builder</text>
-<text x="116" y="308" fill="#D1D9EA" font-family="Arial,Helvetica,sans-serif" font-size="21">Turning ideas into dependable digital products.</text>
-<g font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">
-  <rect x="116" y="360" width="150" height="40" rx="20" fill="#1C2C48" stroke="#385579"/><text x="191" y="385" fill="#BFEFFF" text-anchor="middle">REACT / NEXT.JS</text>
-  <rect x="280" y="360" width="132" height="40" rx="20" fill="#1C2C48" stroke="#385579"/><text x="346" y="385" fill="#C7CFFF" text-anchor="middle">AI &amp; AUTOMATION</text>
-  <rect x="426" y="360" width="125" height="40" rx="20" fill="#1C2C48" stroke="#385579"/><text x="488" y="385" fill="#C7F7E8" text-anchor="middle">TECH LEADERSHIP</text>
-</g>
-<g transform="translate(930 72)">
-  <rect x="0" y="0" width="550" height="350" rx="22" fill="#070D18" stroke="#536A91" stroke-opacity=".65" stroke-width="2"/>
-  <path d="M0 54H550" stroke="#30425F"/>
-  <circle cx="28" cy="27" r="6" fill="#FF6D79"/><circle cx="50" cy="27" r="6" fill="#F6C76A"/><circle cx="72" cy="27" r="6" fill="#65D6A6"/>
-  <text x="108" y="33" fill="#8196B9" font-family="monospace" font-size="13">product-lab / overview.tsx</text>
-  <rect x="28" y="82" width="220" height="238" rx="14" fill="url(#panel)" stroke="#2D4163"/>
-  <text x="50" y="115" fill="#91A6C9" font-family="monospace" font-size="12">SYSTEM STATUS</text>
-  <circle cx="63" cy="157" r="7" fill="#54D6A5"/><text x="82" y="162" fill="#E3ECFC" font-family="Arial,sans-serif" font-size="17" font-weight="700">All systems go</text>
-  <path d="M50 188H220" stroke="#30415E"/><text x="50" y="220" fill="#8DA2C4" font-family="monospace" font-size="12">DEPLOYMENTS</text>
-  <text x="50" y="258" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="30" font-weight="800">03</text>
-  <text x="50" y="287" fill="#7E95B9" font-family="monospace" font-size="11">PRODUCTS IN FOCUS</text>
-  <rect x="270" y="82" width="252" height="104" rx="14" fill="url(#panel)" stroke="#2D4163"/>
-  <text x="292" y="110" fill="#8DA2C4" font-family="monospace" font-size="12">BUILDING</text>
-  <text x="292" y="144" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="22" font-weight="700">Real-world software</text>
-  <rect x="270" y="202" width="252" height="118" rx="14" fill="#141E33" stroke="#2D4163"/>
-  <g font-family="monospace" font-size="13">
-    <text x="292" y="234" fill="#8FA5C8">const</text><text x="337" y="234" fill="#8CDFFF">impact</text><text x="389" y="234" fill="#C8D5EC">=</text><text x="406" y="234" fill="#9DDBB5">build()</text>
-    <text x="292" y="264" fill="#9DDBB5">ship</text><text x="328" y="264" fill="#C8D5EC">.</text><text x="337" y="264" fill="#8CDFFF">learn</text><text x="382" y="264" fill="#C8D5EC">()</text>
-    <text x="292" y="294" fill="#7F91AF">// keep making it better</text>
+
+<!-- Canvas -->
+<rect width="1600" height="500" rx="28" fill="url(#bg)"/>
+<rect width="1600" height="500" rx="28" fill="url(#grid)"/>
+<ellipse cx="1280" cy="255" rx="380" ry="300" fill="url(#aura)" filter="url(#soft)"/>
+<path d="M0 438H1600" stroke="#B5C8E0" stroke-opacity=".10"/>
+<path d="M820 0V500" stroke="#B5C8E0" stroke-opacity=".07" stroke-dasharray="3 9"/>
+
+<!-- Left identity -->
+<g font-family="Inter, Arial, Helvetica, sans-serif">
+  <g transform="translate(92 74)">
+    <rect width="44" height="5" rx="2.5" fill="url(#edge)"/>
+    <text x="58" y="8" fill="#A9BBD0" font-size="14" font-weight="700" letter-spacing="4">YEHIA MOHAMMED  /  PERSONAL BUILD SPACE</text>
   </g>
+
+  <text x="88" y="210" fill="#F4F7FB" font-size="76" font-weight="800" letter-spacing="-3.5">I build things</text>
+  <text x="88" y="292" fill="#F4F7FB" font-size="76" font-weight="800" letter-spacing="-3.5">that <tspan fill="url(#edge)">move ideas</tspan></text>
+  <text x="93" y="350" fill="#C2CEDD" font-size="22" font-weight="500">Software Engineer  <tspan fill="#60758E">/</tspan>  AI Product Builder  <tspan fill="#60758E">/</tspan>  Tech Educator</text>
+  <text x="93" y="390" fill="#8498AE" font-size="17" font-weight="500">Building useful products. Exploring AI. Making technology easier to understand.</text>
+
+  <g transform="translate(92 430)" font-size="12" font-weight="700" letter-spacing="1.4">
+    <circle cx="5" cy="-4" r="4" fill="#8EF0D0"/>
+    <text x="19" y="0" fill="#B7C8D9">ENGINEERING</text>
+    <circle cx="164" cy="-4" r="4" fill="#69D8FF"/>
+    <text x="178" y="0" fill="#B7C8D9">AI &amp; AUTOMATION</text>
+    <circle cx="350" cy="-4" r="4" fill="#A99AFF"/>
+    <text x="364" y="0" fill="#B7C8D9">EDUCATION</text>
+  </g>
+</g>
+
+<!-- Right-side product system -->
+<g transform="translate(900 68)">
+  <!-- connecting paths behind cards -->
+  <g fill="none" stroke="url(#edge)" stroke-opacity=".72" stroke-width="2">
+    <path d="M270 115C330 115 330 70 390 70"/>
+    <path d="M270 115C330 115 330 245 390 245"/>
+    <path d="M145 170V220"/>
+    <path d="M520 130V190"/>
+  </g>
+  <g fill="#8EF0D0">
+    <circle cx="270" cy="115" r="4"/><circle cx="390" cy="70" r="4"/>
+    <circle cx="390" cy="245" r="4"/><circle cx="145" cy="220" r="4"/>
+    <circle cx="520" cy="190" r="4"/>
+  </g>
+
+  <!-- core card -->
+  <rect x="20" y="60" width="250" height="220" rx="20" fill="url(#card)" stroke="#47627A" stroke-opacity=".75"/>
+  <rect x="20" y="60" width="250" height="5" rx="2.5" fill="url(#edge)"/>
+  <text x="46" y="98" fill="#8DA5BC" font-family="monospace" font-size="11" letter-spacing="2">THE BUILD LOOP</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <circle cx="60" cy="140" r="14" fill="#193C42" stroke="#70E1C6"/>
+    <path d="M54 140l4 4 8-9" fill="none" stroke="#8EF0D0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="88" y="146" fill="#F0F5FA" font-size="18" font-weight="700">Understand</text>
+    <path d="M60 157V177" stroke="#54728A" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <circle cx="60" cy="198" r="14" fill="#183549" stroke="#69D8FF"/>
+    <path d="M53 198h14M60 191v14" stroke="#8CE3FF" stroke-width="2" stroke-linecap="round"/>
+    <text x="88" y="204" fill="#F0F5FA" font-size="18" font-weight="700">Build</text>
+    <path d="M60 215V235" stroke="#54728A" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <circle cx="60" cy="254" r="14" fill="#292A4A" stroke="#A99AFF"/>
+    <path d="M53 254l5 5 9-11" fill="none" stroke="#B9ADFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="88" y="260" fill="#F0F5FA" font-size="18" font-weight="700">Improve</text>
+  </g>
+
+  <!-- AI card -->
+  <rect x="390" y="24" width="210" height="112" rx="16" fill="#142638" stroke="#4E8393" stroke-opacity=".8"/>
+  <text x="414" y="54" fill="#82DFF0" font-family="monospace" font-size="11" letter-spacing="1.8">AI SYSTEMS</text>
+  <g transform="translate(414 72)" stroke="#8CE3FF" stroke-width="1.8" fill="none">
+    <circle cx="10" cy="10" r="8"/><circle cx="34" cy="10" r="8"/><circle cx="22" cy="30" r="8"/>
+    <path d="M17 15l-4 8m15-8l4 8M18 10h8"/>
+  </g>
+  <text x="470" y="88" fill="#EDF5FA" font-size="16" font-weight="700">Ideas to agents</text>
+  <text x="470" y="109" fill="#91A8BD" font-size="12">Workflows &amp; tools</text>
+
+  <!-- Product card -->
+  <rect x="390" y="190" width="210" height="112" rx="16" fill="#1B243A" stroke="#746EAE" stroke-opacity=".8"/>
+  <text x="414" y="220" fill="#B5A9FF" font-family="monospace" font-size="11" letter-spacing="1.8">PRODUCT THINKING</text>
+  <g transform="translate(414 238)" fill="none" stroke="#B8ACFF" stroke-width="1.8">
+    <rect x="1" y="1" width="34" height="28" rx="5"/><path d="M1 9h34M8 5h2m5 0h2M9 17h18M9 23h11"/>
+  </g>
+  <text x="470" y="254" fill="#EDF5FA" font-size="16" font-weight="700">From idea</text>
+  <text x="470" y="275" fill="#EDF5FA" font-size="16" font-weight="700">to real use</text>
+
+  <!-- Educator strip -->
+  <rect x="20" y="320" width="580" height="64" rx="15" fill="#121F2D" stroke="#3B566D" stroke-opacity=".8"/>
+  <g transform="translate(44 339)" fill="none" stroke="#8EF0D0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 4l18-7 18 7-18 7z"/><path d="M7 8v11c7 5 15 5 22 0V8M36 4v14"/>
+  </g>
+  <text x="105" y="348" fill="#8EF0D0" font-family="monospace" font-size="11" letter-spacing="1.6">SHARE WHAT I LEARN</text>
+  <text x="105" y="370" fill="#DCE7F1" font-size="16" font-weight="600">Tech education is part of the build.</text>
+  <text x="565" y="359" fill="#637E95" font-family="monospace" font-size="12" text-anchor="end">01 / 03</text>
+</g>
+
+<!-- Fine corner markers -->
+<g fill="none" stroke="#7892A8" stroke-opacity=".38" stroke-width="1.2">
+  <path d="M34 58V34H58M1542 34h24v24M34 442v24h24M1542 466h24v-24"/>
 </g>
 </svg>
