@@ -38,13 +38,13 @@ jobs:
 
       - name: Commit generated GIF
         run: |
-          if git diff --quiet -- assets/profile-hero.gif; then
+          git add assets/profile-hero.gif
+          if git diff --cached --quiet; then
             echo "Animated banner is already up to date."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/profile-hero.gif
           git commit -m "Generate animated profile banner"
           git push origin HEAD:main
