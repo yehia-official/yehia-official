@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Yehia Mohammed — Software Engineer, AI Product Builder and Tech Educator"/>
+<img src="./assets/profile-hero.gif" width="100%" alt="Yehia Mohammed — Software Engineer, AI Product Builder and Tech Educator"/>
 
 <br/>
 
