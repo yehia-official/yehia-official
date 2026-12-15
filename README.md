@@ -45,7 +45,7 @@ My work brings together **software engineering, AI-powered products, developer t
 
 **n8n Workflow Validator · Node.js CLI · GitHub Action**
 
-A lightweight, dependency-free tool that checks exported n8n workflows before import or deployment. It validates workflow structure and connection graphs, detects likely hardcoded secrets without exposing values, and audits HTTP Request nodes for missing timeouts, cleartext URLs, disabled TLS verification, and credential/authentication mismatches.
+A lightweight, dependency-free tool that checks exported n8n workflows before import or deployment. It validates workflow structure and connection graphs, detects likely hardcoded secrets without exposing values, audits risky HTTP Request settings, and flags literal expression references to nodes that were deleted or renamed.
 
 <a href="https://github.com/yehia-official/workflowguard"><img src="https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="WorkflowGuard source"/></a>
 <a href="https://www.npmjs.com/package/@yehia-official/workflowguard"><img src="https://img.shields.io/npm/v/@yehia-official/workflowguard?style=for-the-badge&logo=npm&logoColor=white" alt="WorkflowGuard on npm"/></a>
