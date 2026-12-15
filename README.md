@@ -37,6 +37,26 @@ My work brings together **software engineering, AI-powered products, developer t
 - **Engineering quality** — Automated tests, input and schema validation, security hardening, CI pipelines, and maintainable documentation.
 - **Community & education** — Technical Leader at **GDG on Campus Al-Azhar** and Co-founder of **Spark AI Bootcamp**, focused on practical AI learning for Arabic-speaking students.
 
+## Featured open-source tool
+
+<div align="center">
+
+<a href="https://github.com/yehia-official/workflowguard"><strong>WorkflowGuard</strong></a>
+
+**n8n Workflow Validator · Node.js CLI · GitHub Action**
+
+A lightweight, dependency-free tool that checks exported n8n workflows before import or deployment. It validates workflow structure and connection graphs, detects likely hardcoded secrets without exposing their values, and flags HTTP Request nodes without a timeout.
+
+<a href="https://github.com/yehia-official/workflowguard"><img src="https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="WorkflowGuard source"/></a>
+<a href="https://www.npmjs.com/package/@yehia-official/workflowguard"><img src="https://img.shields.io/npm/v/@yehia-official/workflowguard?style=for-the-badge&logo=npm&logoColor=white" alt="WorkflowGuard on npm"/></a>
+<a href="https://github.com/yehia-official/workflowguard/actions"><img src="https://img.shields.io/badge/CI-Node.js%2022%20%7C%2024%20%7C%2026-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="WorkflowGuard CI"/></a>
+
+`npm install --global @yehia-official/workflowguard`
+
+[Repository](https://github.com/yehia-official/workflowguard) · [npm package](https://www.npmjs.com/package/@yehia-official/workflowguard) · [GitHub Action](https://github.com/yehia-official/workflowguard#github-action)
+
+</div>
+
 ## Selected work
 
 A selection of products and engineering work across AI-powered applications, operational systems, automation, and developer tools. I care about the complete system behind a product — not just the screen a user sees.
