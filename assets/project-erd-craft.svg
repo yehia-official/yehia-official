@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1715"/><stop offset="1" stop-color="#142A24"/></linearGradient><linearGradient id="a"><stop stop-color="#B0F17A"/><stop offset="1" stop-color="#58D6B4"/></linearGradient></defs>
+<rect width="1200" height="630" rx="28" fill="url(#b)"/><circle cx="1060" cy="70" r="245" fill="#89E7A7" opacity=".07"/>
+<text x="76" y="100" fill="#A8E98B" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">VISUAL DATABASE DESIGNER</text>
+<text x="76" y="200" fill="#F3FBF5" font-family="Arial,sans-serif" font-size="72" font-weight="800">ERD Craft</text>
+<text x="80" y="260" fill="#BED7C8" font-family="Arial,sans-serif" font-size="24">Shape your data model. See how it connects.</text>
+<text x="80" y="315" fill="#8FAF9C" font-family="Arial,sans-serif" font-size="20">Import SQL • Edit visually • Export &amp; share</text>
+<g transform="translate(640 82)" font-family="Arial,sans-serif">
+<path d="M170 115L310 190M170 290L310 190M170 115L40 190" stroke="#74D5AD" stroke-width="4" fill="none" opacity=".8"/>
+<rect x="0" y="55" width="175" height="145" rx="14" fill="#1D342D" stroke="#72D8AA" stroke-width="2"/><rect x="0" y="55" width="175" height="38" rx="14" fill="#2B4A3C"/><path d="M0 80H175V93H0Z" fill="#2B4A3C"/><text x="20" y="81" fill="#D8F7D8" font-size="15" font-weight="700">USERS</text><path d="M20 115H155M20 145H155M20 175H155" stroke="#527A65" stroke-width="2"/><text x="20" y="135" fill="#B8D8C2" font-size="12">id · PK</text><text x="20" y="165" fill="#B8D8C2" font-size="12">email</text>
+<rect x="310" y="130" width="175" height="145" rx="14" fill="#1D342D" stroke="#72D8AA" stroke-width="2"/><rect x="310" y="130" width="175" height="38" rx="14" fill="#2B4A3C"/><path d="M310 155H485V168H310Z" fill="#2B4A3C"/><text x="330" y="156" fill="#D8F7D8" font-size="15" font-weight="700">ORDERS</text><path d="M330 190H465M330 220H465M330 250H465" stroke="#527A65" stroke-width="2"/><text x="330" y="210" fill="#B8D8C2" font-size="12">id · PK</text><text x="330" y="240" fill="#B8D8C2" font-size="12">user_id · FK</text>
+<rect x="0" y="245" width="175" height="145" rx="14" fill="#1D342D" stroke="#72D8AA" stroke-width="2"/><rect x="0" y="245" width="175" height="38" rx="14" fill="#2B4A3C"/><path d="M0 270H175V283H0Z" fill="#2B4A3C"/><text x="20" y="271" fill="#D8F7D8" font-size="15" font-weight="700">PRODUCTS</text><path d="M20 305H155M20 335H155M20 365H155" stroke="#527A65" stroke-width="2"/><text x="20" y="325" fill="#B8D8C2" font-size="12">id · PK</text><text x="20" y="355" fill="#B8D8C2" font-size="12">name</text>
+</g>
+<rect x="78" y="405" width="192" height="42" rx="21" fill="url(#a)"/><text x="174" y="432" text-anchor="middle" fill="#10241D" font-family="Arial,sans-serif" font-size="15" font-weight="800">NO SIGNUP REQUIRED</text>
+</svg>
