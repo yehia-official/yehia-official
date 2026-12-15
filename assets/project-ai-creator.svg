@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101C1C"/><stop offset="1" stop-color="#1A3031"/></linearGradient><linearGradient id="a"><stop stop-color="#FFB36C"/><stop offset="1" stop-color="#64E2D4"/></linearGradient></defs>
+<rect width="1200" height="630" rx="28" fill="url(#b)"/><circle cx="1000" cy="120" r="240" fill="#67E4CF" opacity=".09"/>
+<text x="76" y="100" fill="#85DCC9" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">AUTONOMOUS CONTENT WORKFLOW</text>
+<text x="76" y="195" fill="#F4FAF8" font-family="Arial,sans-serif" font-size="58" font-weight="800">AI Creator</text><text x="76" y="260" fill="#F4FAF8" font-family="Arial,sans-serif" font-size="58" font-weight="800">Operating System</text>
+<text x="80" y="320" fill="#B3CBC5" font-family="Arial,sans-serif" font-size="23">From trend research to a complete content pack.</text>
+<g transform="translate(660 135)" font-family="Arial,sans-serif">
+<rect x="0" y="0" width="150" height="105" rx="16" fill="#263F40" stroke="#4A827B"/><text x="75" y="39" fill="#8EE4D2" font-size="13" font-weight="700" text-anchor="middle">COLLECT</text><text x="75" y="69" fill="#F4FAF8" font-size="17" font-weight="700" text-anchor="middle">9 sources</text>
+<path d="M153 52H185" stroke="#78DCC9" stroke-width="3"/><path d="M178 45L186 52L178 59" fill="none" stroke="#78DCC9" stroke-width="3"/>
+<rect x="190" y="0" width="150" height="105" rx="16" fill="#263F40" stroke="#4A827B"/><text x="265" y="39" fill="#8EE4D2" font-size="13" font-weight="700" text-anchor="middle">ANALYZE</text><text x="265" y="69" fill="#F4FAF8" font-size="17" font-weight="700" text-anchor="middle">AI ranking</text>
+<path d="M343 52H375" stroke="#78DCC9" stroke-width="3"/><path d="M368 45L376 52L368 59" fill="none" stroke="#78DCC9" stroke-width="3"/>
+<rect x="380" y="0" width="150" height="105" rx="16" fill="#263F40" stroke="#4A827B"/><text x="455" y="39" fill="#8EE4D2" font-size="13" font-weight="700" text-anchor="middle">GENERATE</text><text x="455" y="69" fill="#F4FAF8" font-size="17" font-weight="700" text-anchor="middle">9 formats</text>
+<path d="M455 107V160" stroke="#78DCC9" stroke-width="3"/><path d="M448 153L455 161L462 153" fill="none" stroke="#78DCC9" stroke-width="3"/>
+<rect x="190" y="165" width="340" height="115" rx="16" fill="#152727" stroke="#4A827B"/><text x="360" y="202" fill="#8EE4D2" font-size="13" font-weight="700" text-anchor="middle">DISTRIBUTE &amp; REPORT</text><g fill="#F4FAF8" font-size="14"><rect x="220" y="222" width="70" height="32" rx="8" fill="#315B58"/><text x="255" y="243" text-anchor="middle">Notion</text><rect x="302" y="222" width="70" height="32" rx="8" fill="#315B58"/><text x="337" y="243" text-anchor="middle">Sheets</text><rect x="384" y="222" width="70" height="32" rx="8" fill="#315B58"/><text x="419" y="243" text-anchor="middle">Drive</text></g>
+</g>
+<rect x="78" y="405" width="190" height="42" rx="21" fill="url(#a)"/><text x="173" y="432" text-anchor="middle" fill="#122623" font-family="Arial,sans-serif" font-size="15" font-weight="800">40 WORKFLOW MODULES</text>
+</svg>
