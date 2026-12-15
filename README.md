@@ -100,7 +100,7 @@ A selection of products and engineering work across AI-powered applications, ope
 <p>A browser-based tool for designing and sharing entity-relationship diagrams without an account or backend.</p>
 <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>SVG</code> <code>Canvas API</code></p>
 <p><strong>Useful features:</strong> drag-and-drop tables, relationship editing, SQL import/export, shareable URLs, PNG/JSON export, undo/redo, and auto-save.</p>
-<p><a href="https://erd-craft.vercel.app/"><strong>↗ Try ERD Craft</strong></a>　·　<a href="https://github.com/yehia-official/ERD-Craft"><strong>Source code</strong></a></p>
+<p><a href="https://erd-craft.vercel.app/"><strong>↗ Try ERD Craft</strong></a>　·　<sub>Source code: private repository</sub></p>
 </td>
 <td width="50%" valign="top">
 <h3>Beyond the code</h3>
