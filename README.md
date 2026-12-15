@@ -20,56 +20,34 @@
 
 <div align="center">
 
-[ **Selected Work** ](#selected-work)　·　[ **Tech Stack** ](#toolkit)　·　[ **GitHub Activity** ](#github-activity)　·　[ **Connect** ](#lets-connect)
+[ **Engineering Focus** ](#who-i-am)　·　[ **Selected Work** ](#selected-work)　·　[ **Toolkit** ](#toolkit)　·　[ **GitHub Activity** ](#github-activity)　·　[ **Connect** ](#lets-connect)
 
 </div>
 
 ## Who I am
 
-I'm a frontend engineer and AI product builder who enjoys taking an idea all the way to a working product — shaping the experience, connecting the systems behind it, and making sure the result is useful beyond a demo.
+I'm a **Software Engineer and AI Product Builder** focused on turning real problems into useful, dependable software.
 
-My work sits at the intersection of **web engineering, AI-powered products, automation, and technical education**.
+I enjoy working across the full product lifecycle: understanding the problem, shaping the system, building the application and its data layer, integrating AI where it adds value, and improving the product after it ships.
 
-- **Product engineering** — React, Next.js, TypeScript, and full-stack application development.
-- **AI & automation** — practical AI features, LLM workflows, and automation with tools such as Google Genkit and n8n.
-- **Community leadership** — Technical Leader at **GDG on Campus Al-Azhar**.
-- **Tech education** — Co-founder of **Spark AI Bootcamp**, focused on practical AI learning for Arabic-speaking students.
+My work brings together **software engineering, AI-powered products, developer tools, automation, and technical education**.
+
+- **Software engineering** — Full-stack applications, APIs, data modelling, authentication, access control, and product workflows using TypeScript, JavaScript, Python, Node.js, Next.js, PostgreSQL, and Firebase.
+- **AI product building** — Practical LLM-powered features, AI-assisted workflows, and automation using Google Genkit, n8n, and APIs.
+- **Engineering quality** — Automated tests, input and schema validation, security hardening, CI pipelines, and maintainable documentation.
+- **Community & education** — Technical Leader at **GDG on Campus Al-Azhar** and Co-founder of **Spark AI Bootcamp**, focused on practical AI learning for Arabic-speaking students.
 
 ## Selected work
 
-A few projects that show the kind of problems I like working on — from operational systems to AI-powered workflows and developer tools.
+A selection of products and engineering work across AI-powered applications, operational systems, automation, and developer tools. I care about the complete system behind a product — not just the screen a user sees.
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.gdgcalazhar.com/opening2027">
-<img src="./assets/project-opening.svg" width="100%" alt="GDGOC Opening — event registration and ticketing platform"/>
-</a>
-<h3>01 / GDGOC Opening 2027</h3>
-<p><strong>Event Registration &amp; Ticketing Platform</strong></p>
-<p>Built for the GDG on Campus Al-Azhar opening event. Covers the attendee journey from registration and payment review to QR ticket delivery and event-day check-in.</p>
-<p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle</code></p>
-<p><strong>Engineering details:</strong> protected admin sessions, role-based access, rate limiting, audit logs, payment-proof handling, and a self-test suite with 146 checks.</p>
-<p><a href="https://www.gdgcalazhar.com/opening2027"><strong>↗ Explore live platform</strong></a>　·　<sub>Source code: private</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://mini-tharwat-v2.vercel.app">
-<img src="./assets/project-mini-tharwat.svg" width="100%" alt="Mini Tharwat — career development business platform"/>
-</a>
-<h3>02 / Mini Tharwat</h3>
-<p><strong>Career Development &amp; HR Platform</strong></p>
-<p>A bilingual, Arabic-first company website connected to an operations dashboard for programmes, applications, inquiries, services, projects, and graduate stories.</p>
-<p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle</code></p>
-<p><strong>Engineering details:</strong> RTL experience, role-based dashboard permissions, lead management, content management, and optional notifications.</p>
-<p><a href="https://mini-tharwat-v2.vercel.app"><strong>↗ Visit live website</strong></a>　·　<sub>Source code: private</sub></p>
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://quizzy-hxi6.vercel.app">
 <img src="./assets/project-assessly.svg" width="100%" alt="Assessly — AI-powered academic assessment platform"/>
 </a>
-<h3>03 / Assessly <sub>(formerly Quizzy)</sub></h3>
+<h3>01 / Assessly <sub>(formerly Quizzy)</sub></h3>
 <p><strong>AI-Powered Assessment Platform</strong></p>
 <p>An academic assessment product with dedicated student, teacher, and admin experiences — from creating and scheduling exams to taking assessments and reviewing results.</p>
 <p><code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> <code>Google Genkit</code></p>
@@ -80,12 +58,36 @@ A few projects that show the kind of problems I like working on — from operati
 <a href="https://github.com/yehia-official/Ai-creator-operating-system">
 <img src="./assets/project-ai-creator.svg" width="100%" alt="AI Creator Operating System — automated content workflow"/>
 </a>
-<h3>04 / AI Creator Operating System</h3>
+<h3>02 / AI Creator Operating System</h3>
 <p><strong>Automated Research-to-Content Workflow</strong></p>
 <p>A self-hosted n8n system that finds content opportunities, ranks them with AI, generates a multi-format content pack, distributes outputs, and reports workflow health.</p>
 <p><code>n8n</code> <code>LLMs</code> <code>APIs</code> <code>Automation</code></p>
 <p><strong>Pipeline:</strong> 9 research sources, 40 workflow modules, 9 content formats, and 6 storage destinations.</p>
 <p><a href="https://github.com/yehia-official/Ai-creator-operating-system"><strong>↗ Explore source &amp; architecture</strong></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.gdgcalazhar.com/opening2027">
+<img src="./assets/project-opening.svg" width="100%" alt="GDGOC Opening — event registration and ticketing platform"/>
+</a>
+<h3>03 / GDGOC Opening 2027</h3>
+<p><strong>Event Registration &amp; Ticketing Platform</strong></p>
+<p>Built for the GDG on Campus Al-Azhar opening event. Covers the attendee journey from registration and payment review to QR ticket delivery and event-day check-in.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle</code></p>
+<p><strong>Engineering details:</strong> protected admin sessions, role-based access, rate limiting, audit logs, payment-proof handling, and a self-test suite with 146 checks.</p>
+<p><a href="https://www.gdgcalazhar.com/opening2027"><strong>↗ Explore live platform</strong></a>　·　<sub>Source code: private</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://mini-tharwat-v2.vercel.app">
+<img src="./assets/project-mini-tharwat.svg" width="100%" alt="Mini Tharwat — career development business platform"/>
+</a>
+<h3>04 / Mini Tharwat</h3>
+<p><strong>Career Development &amp; HR Platform</strong></p>
+<p>A bilingual, Arabic-first company website connected to an operations dashboard for programmes, applications, inquiries, services, projects, and graduate stories.</p>
+<p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle</code></p>
+<p><strong>Engineering details:</strong> RTL experience, role-based dashboard permissions, lead management, content management, and optional notifications.</p>
+<p><a href="https://mini-tharwat-v2.vercel.app"><strong>↗ Visit live website</strong></a>　·　<sub>Source code: private</sub></p>
 </td>
 </tr>
 <tr>
@@ -120,7 +122,7 @@ A few projects that show the kind of problems I like working on — from operati
 | [AI Agent Developer Roadmap 2026](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | A 25-stage, project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. |
 | [GDGC HTML Course 2026](https://github.com/yehia-official/GDGC-2026) · [Live course](https://gdgc-2026.vercel.app) | A browser-based HTML course with four parts, a consolidated reference, and practical exercises. |
 | [TypeScript Bootcamp](https://github.com/yehia-official/TypeScript-Bootcamp-Elzero) | A structured archive of TypeScript bootcamp assignments and practice. |
-| [FormPulse Enterprise Prototype](https://github.com/yehia-official/hi) | A front-end prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
+| [FormPulse Enterprise Prototype](https://github.com/yehia-official/hi) | A browser-based prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
 
 
 ## Engineering improvements in my projects
@@ -148,17 +150,17 @@ One existing contribution is still under review. My focus from here is improving
 
 <div align="center">
 
-**Languages &amp; Core**
+**Languages &amp; Core Engineering**
 
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,cpp,py&theme=dark" alt="Languages and core technologies"/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,cpp&theme=dark" alt="TypeScript, JavaScript, Python and C++"/>
 
-**Frontend &amp; Product Development**
+**Application Engineering**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" alt="Frontend technologies"/>
+<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,tailwind,vite&theme=dark" alt="Node.js, React, Next.js and application tools"/>
 
-**Backend, Data &amp; Delivery**
+**Data, Infrastructure &amp; Delivery**
 
-<img src="https://skillicons.dev/icons?i=nodejs,postgres,firebase,mongodb,vercel,git,github&theme=dark" alt="Backend and tools"/>
+<img src="https://skillicons.dev/icons?i=postgres,firebase,mongodb,vercel,git,github&theme=dark" alt="PostgreSQL, Firebase, MongoDB, Vercel and GitHub"/>
 
 <br/>
 
