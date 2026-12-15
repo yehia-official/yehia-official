@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071720"/><stop offset="1" stop-color="#102E3A"/></linearGradient><linearGradient id="a"><stop stop-color="#55E3D0"/><stop offset="1" stop-color="#65A9FF"/></linearGradient><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A1F3E8" stroke-opacity=".08"/></pattern></defs>
+<rect width="1200" height="630" rx="28" fill="url(#b)"/><rect width="1200" height="630" rx="28" fill="url(#g)"/>
+<text x="76" y="100" fill="#72DED0" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">EVENT OPERATIONS PLATFORM</text>
+<text x="76" y="190" fill="#F3FBFF" font-family="Arial,sans-serif" font-size="58" font-weight="800">Registration.</text><text x="76" y="260" fill="#F3FBFF" font-family="Arial,sans-serif" font-size="58" font-weight="800">Tickets. Check-in.</text>
+<text x="80" y="320" fill="#AFC9D2" font-family="Arial,sans-serif" font-size="24">A complete event journey — from signup to the door.</text>
+<g transform="translate(730 100)">
+<rect x="0" y="0" width="390" height="430" rx="22" fill="#F6FAFC"/><rect x="0" y="0" width="390" height="66" rx="22" fill="#EAF1F5"/><path d="M0 44H390V66H0Z" fill="#EAF1F5"/>
+<text x="26" y="42" fill="#183445" font-family="Arial,sans-serif" font-size="18" font-weight="700">ATTENDEE TICKET</text>
+<rect x="25" y="92" width="340" height="112" rx="14" fill="#102C3B"/>
+<text x="48" y="128" fill="#79E6D6" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">GDG ON CAMPUS AL-AZHAR</text><text x="48" y="166" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="28" font-weight="800">Season Opening</text>
+<text x="28" y="244" fill="#587180" font-family="Arial,sans-serif" font-size="12" font-weight="700">TICKET ID</text><text x="28" y="274" fill="#183445" font-family="monospace" font-size="20" font-weight="700">GDG-8F42-21</text>
+<g transform="translate(250 230)" fill="#142C38"><rect width="90" height="90" fill="#fff"/><path d="M4 4h28v28H4zM58 4h28v28H58zM4 58h28v28H4zM40 4h6v6h-6zM48 16h8v8h-8zM38 38h8v8h-8zM50 48h7v7h-7zM68 44h6v6h-6zM42 68h7v7h-7zM60 64h8v8h-8zM76 78h8v8h-8z" /></g>
+<path d="M28 350H362" stroke="#D9E3E8" stroke-dasharray="6 7"/><text x="28" y="390" fill="#348E84" font-family="Arial,sans-serif" font-size="15" font-weight="700">APPROVED • READY TO SCAN</text>
+</g>
+<rect x="78" y="405" width="172" height="42" rx="21" fill="url(#a)"/><text x="164" y="432" text-anchor="middle" fill="#06232B" font-family="Arial,sans-serif" font-size="16" font-weight="800">146 TEST CHECKS</text>
+</svg>
