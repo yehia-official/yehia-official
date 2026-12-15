@@ -110,6 +110,17 @@ A few projects that show the kind of problems I like working on — from operati
 </tr>
 </table>
 
+## Open-source contributions
+
+I also contribute improvements beyond my own projects:
+
+| Project | Contribution | Status |
+|---|---|---|
+| [Dial Coder](https://github.com/tokenshore/dial-coder) | Default discovery for both `DIAL.md` and `AGENTS.md`, with ordered precedence, tests, and documentation | [PR #118 — open](https://github.com/tokenshore/dial-coder/pull/118) |
+| [Python Prep](https://github.com/yehia-official/Python-Prep) | Accurate project documentation and automated TypeScript checks | [PR #1 — open](https://github.com/yehia-official/Python-Prep/pull/1) |
+| [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system) | Structural validation for exported n8n workflow graphs | [PR #1 — merged](https://github.com/yehia-official/Ai-creator-operating-system/pull/1) |
+| [AI Agent Developer Roadmap](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | Contribution guidelines, issue forms, and pull request template | [PR #1 — merged](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026/pull/1) |
+
 ## Toolkit
 
 <div align="center">
