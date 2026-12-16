@@ -37,6 +37,19 @@ My work brings together **software engineering, AI-powered products, developer t
 - **Engineering quality** — Automated tests, input and schema validation, security hardening, CI pipelines, and maintainable documentation.
 - **Community & education** — Technical Leader at **GDG on Campus Al-Azhar** and Co-founder of **Spark AI Bootcamp**, focused on practical AI learning for Arabic-speaking students.
 
+## Recent engineering milestones
+
+My latest work has focused on making the products easier to understand, evaluate, adopt, and maintain — not just adding more features.
+
+| Focus | What changed |
+|---|---|
+| **Architecture-first project documentation** | Refreshed six flagship open-source repositories with project-specific animated architecture visuals, Mermaid system and workflow diagrams, practical setup and usage guidance, and clearer scope boundaries: [WorkflowGuard](https://github.com/yehia-official/workflowguard), [CartIQ SDK](https://github.com/yehia-official/cartiq-sdk-ts), [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system), [GENO](https://github.com/yehia-official/geno), [Python Prep](https://github.com/yehia-official/Python-Prep), and [ERD Craft](https://github.com/yehia-official/ERD-Craft). |
+| **Security and contributor readiness** | Added project-specific `SECURITY.md` and `CONTRIBUTING.md` guidance to CartIQ SDK, GENO, Python Prep, and ERD Craft, and added a tailored security-reporting policy to AI Creator Operating System. |
+| **WorkflowGuard v0.5.0** | Published the dependency-free n8n workflow preflight validator as an npm package, with a Node.js CLI, validation API, GitHub Action, and text/JSON/SARIF diagnostics. It statically checks exported workflow JSON; it does not execute workflows or verify credentials. |
+| **What comes next** | Moving WorkflowGuard toward external validation with independent n8n builders, so real-world feedback—not assumptions—guides the next improvements. No user-adoption numbers are claimed yet. |
+
+---
+
 ## Featured open-source tool
 
 <div align="center">
