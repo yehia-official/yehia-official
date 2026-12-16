@@ -143,19 +143,14 @@ These public repositories show different parts of my engineering work — from d
 | [CartIQ TypeScript SDK](https://github.com/yehia-official/cartiq-sdk-ts) | A typed, zero-runtime-dependency TypeScript client for the CartIQ market API, with structured errors, bounded retries, request metadata, and runtime smoke tests. |
 | [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system) | A self-hosted n8n workflow that researches opportunities, ranks them with AI, generates multi-format content, distributes outputs, and reports workflow health. |
 | [GENO](https://github.com/yehia-official/geno) | An AI-assisted automation-planning API that turns business-process descriptions into structured n8n-style workflow plans. |
-| [Python Prep](https://github.com/yehia-official/Python-Prep) | A bilingual Python learning platform with 45 lessons, quizzes, curriculum validation, and AI-assisted learning feedback. |
+| [Python Prep](https://github.com/yehia-official/Python-Prep) · [Live demo](https://python-prep.netlify.app/) | A bilingual Python learning platform with 45 lessons, quizzes, curriculum validation, and AI-assisted learning feedback. |
 | [ERD Craft](https://github.com/yehia-official/ERD-Craft) | A browser-based database diagram editor with relationship modelling, SQL import/export, shareable URLs, and PNG/JSON export. |
 | [Yehia Tech Hub](https://github.com/yehia-official/youtube) | An Arabic-first Next.js site for programming education, courses, articles, videos, and developer resources. |
 | [AI Agent Developer Roadmap 2026](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | A 25-stage, project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. |
 | [GDGC HTML Course 2026](https://github.com/yehia-official/GDGC-2026) · [Live course](https://gdgc-2026.vercel.app) | A browser-based HTML course with four parts, a consolidated reference, and practical exercises. |
 | [TypeScript Bootcamp](https://github.com/yehia-official/TypeScript-Bootcamp-Elzero) | A structured archive of TypeScript bootcamp assignments and practice. |
 | [FormPulse Enterprise Prototype](https://github.com/yehia-official/FormPulse) | A browser-based prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
-| [Python Prep](https://github.com/yehia-official/Python-Prep) · [Live demo](https://python-prep.netlify.app/) | A bilingual Python learning platform with 45 lessons, quizzes, and AI-assisted learning feedback. |
-| [Yehia Tech Hub](https://github.com/yehia-official/youtube) | An Arabic-first Next.js site for programming education, courses, articles, videos, and developer resources. |
-| [AI Agent Developer Roadmap 2026](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | A 25-stage, project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. |
-| [GDGC HTML Course 2026](https://github.com/yehia-official/GDGC-2026) · [Live course](https://gdgc-2026.vercel.app) | A browser-based HTML course with four parts, a consolidated reference, and practical exercises. |
-| [TypeScript Bootcamp](https://github.com/yehia-official/TypeScript-Bootcamp-Elzero) | A structured archive of TypeScript bootcamp assignments and practice. |
-| [FormPulse Enterprise Prototype](https://github.com/yehia-official/FormPulse) | A browser-based prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
+
 
 
 ## Engineering improvements in my projects
