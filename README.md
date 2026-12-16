@@ -120,7 +120,7 @@ A selection of products and engineering work across AI-powered applications, ope
 <p>A browser-based tool for designing and sharing entity-relationship diagrams without an account or backend.</p>
 <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>SVG</code> <code>Canvas API</code></p>
 <p><strong>Useful features:</strong> drag-and-drop tables, relationship editing, SQL import/export, shareable URLs, PNG/JSON export, undo/redo, and auto-save.</p>
-<p><a href="https://erd-craft.vercel.app/"><strong>↗ Try ERD Craft</strong></a>　·　<sub>Source code: private repository</sub></p>
+<p><a href="https://erd-craft.vercel.app/"><strong>↗ Try ERD Craft</strong></a>　·　<a href="https://github.com/yehia-official/ERD-Craft"><strong>↗ Open-source repository</strong></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Beyond the code</h3>
@@ -142,7 +142,7 @@ A selection of products and engineering work across AI-powered applications, ope
 | [AI Agent Developer Roadmap 2026](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | A 25-stage, project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. |
 | [GDGC HTML Course 2026](https://github.com/yehia-official/GDGC-2026) · [Live course](https://gdgc-2026.vercel.app) | A browser-based HTML course with four parts, a consolidated reference, and practical exercises. |
 | [TypeScript Bootcamp](https://github.com/yehia-official/TypeScript-Bootcamp-Elzero) | A structured archive of TypeScript bootcamp assignments and practice. |
-| [FormPulse Enterprise Prototype](https://github.com/yehia-official/hi) | A browser-based prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
+| [FormPulse Enterprise Prototype](https://github.com/yehia-official/FormPulse) | A browser-based prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
 
 
 ## Engineering improvements in my projects
@@ -154,7 +154,7 @@ These are changes made inside repositories I maintain:
 | [Python Prep](https://github.com/yehia-official/Python-Prep) | Normalized Arabic and English curriculum levels, added curriculum regression validation, enforced TypeScript-safe Next.js 15 routes, and added a production build gate. [PR #1](https://github.com/yehia-official/Python-Prep/pull/1) · [PR #2](https://github.com/yehia-official/Python-Prep/pull/2) · [PR #3](https://github.com/yehia-official/Python-Prep/pull/3) |
 | [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system) | Added exported-workflow structural validation and 10 unit tests for malformed graphs, duplicate IDs, credentials, and invalid connections. [PR #2](https://github.com/yehia-official/Ai-creator-operating-system/pull/2) |
 | [Yehia Tech Hub](https://github.com/yehia-official/youtube) | Removed the production-build TypeScript bypass, fixed Next.js 15 dynamic article params, and added build verification to CI. [PR #2](https://github.com/yehia-official/youtube/pull/2) |
-| [FormPulse](https://github.com/yehia-official/hi) | Hardened static-file path handling against traversal and symlink escapes; added 7 security regression tests and Node.js 22/24 CI. [PR #1](https://github.com/yehia-official/hi/pull/1) |
+| [FormPulse](https://github.com/yehia-official/FormPulse) | Hardened static-file path handling against traversal and symlink escapes; added 7 security regression tests and Node.js 22/24 CI. [PR #1](https://github.com/yehia-official/FormPulse/pull/1) |
 | [AI Agent Developer Roadmap](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | Added contribution guidelines, focused issue forms, and a pull request template. [Implementation](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026/commit/022eb0ec3d76c7502e9587d6db10c5fecc1e4e69) |
 
 ## External open-source work
