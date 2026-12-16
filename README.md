@@ -133,16 +133,29 @@ A selection of products and engineering work across AI-powered applications, ope
 </table>
 
 
-## More projects
+## Open-source projects & additional work
+
+These public repositories show different parts of my engineering work — from developer tooling and typed APIs to AI automation, learning products, and visual database design.
 
 | Project | What it is |
 |---|---|
+| [WorkflowGuard](https://github.com/yehia-official/workflowguard) | An n8n workflow preflight validator with a Node.js CLI and GitHub Action. Checks workflow structure, connection graphs, likely hardcoded secrets, risky HTTP settings, and literal node references. |
+| [CartIQ TypeScript SDK](https://github.com/yehia-official/cartiq-sdk-ts) | A typed, zero-runtime-dependency TypeScript client for the CartIQ market API, with structured errors, bounded retries, request metadata, and runtime smoke tests. |
+| [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system) | A self-hosted n8n workflow that researches opportunities, ranks them with AI, generates multi-format content, distributes outputs, and reports workflow health. |
+| [GENO](https://github.com/yehia-official/geno) | An AI-assisted automation-planning API that turns business-process descriptions into structured n8n-style workflow plans. |
+| [Python Prep](https://github.com/yehia-official/Python-Prep) | A bilingual Python learning platform with 45 lessons, quizzes, curriculum validation, and AI-assisted learning feedback. |
+| [ERD Craft](https://github.com/yehia-official/ERD-Craft) | A browser-based database diagram editor with relationship modelling, SQL import/export, shareable URLs, and PNG/JSON export. |
+| [Yehia Tech Hub](https://github.com/yehia-official/youtube) | An Arabic-first Next.js site for programming education, courses, articles, videos, and developer resources. |
+| [AI Agent Developer Roadmap 2026](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | A 25-stage, project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. |
+| [GDGC HTML Course 2026](https://github.com/yehia-official/GDGC-2026) · [Live course](https://gdgc-2026.vercel.app) | A browser-based HTML course with four parts, a consolidated reference, and practical exercises. |
+| [TypeScript Bootcamp](https://github.com/yehia-official/TypeScript-Bootcamp-Elzero) | A structured archive of TypeScript bootcamp assignments and practice. |
+| [FormPulse Enterprise Prototype](https://github.com/yehia-official/FormPulse) | A browser-based prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
 | [Python Prep](https://github.com/yehia-official/Python-Prep) · [Live demo](https://python-prep.netlify.app/) | A bilingual Python learning platform with 45 lessons, quizzes, and AI-assisted learning feedback. |
 | [Yehia Tech Hub](https://github.com/yehia-official/youtube) | An Arabic-first Next.js site for programming education, courses, articles, videos, and developer resources. |
 | [AI Agent Developer Roadmap 2026](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | A 25-stage, project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. |
 | [GDGC HTML Course 2026](https://github.com/yehia-official/GDGC-2026) · [Live course](https://gdgc-2026.vercel.app) | A browser-based HTML course with four parts, a consolidated reference, and practical exercises. |
 | [TypeScript Bootcamp](https://github.com/yehia-official/TypeScript-Bootcamp-Elzero) | A structured archive of TypeScript bootcamp assignments and practice. |
-| [FormPulse Enterprise Prototype](https://github.com/yehia-official/hi) | A browser-based prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
+| [FormPulse Enterprise Prototype](https://github.com/yehia-official/FormPulse) | A browser-based prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
 
 
 ## Engineering improvements in my projects
@@ -154,7 +167,7 @@ These are changes made inside repositories I maintain:
 | [Python Prep](https://github.com/yehia-official/Python-Prep) | Normalized Arabic and English curriculum levels, added curriculum regression validation, enforced TypeScript-safe Next.js 15 routes, and added a production build gate. [PR #1](https://github.com/yehia-official/Python-Prep/pull/1) · [PR #2](https://github.com/yehia-official/Python-Prep/pull/2) · [PR #3](https://github.com/yehia-official/Python-Prep/pull/3) |
 | [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system) | Added exported-workflow structural validation and 10 unit tests for malformed graphs, duplicate IDs, credentials, and invalid connections. [PR #2](https://github.com/yehia-official/Ai-creator-operating-system/pull/2) |
 | [Yehia Tech Hub](https://github.com/yehia-official/youtube) | Removed the production-build TypeScript bypass, fixed Next.js 15 dynamic article params, and added build verification to CI. [PR #2](https://github.com/yehia-official/youtube/pull/2) |
-| [FormPulse](https://github.com/yehia-official/hi) | Hardened static-file path handling against traversal and symlink escapes; added 7 security regression tests and Node.js 22/24 CI. [PR #1](https://github.com/yehia-official/hi/pull/1) |
+| [FormPulse](https://github.com/yehia-official/FormPulse) | Hardened static-file path handling against traversal and symlink escapes; added 7 security regression tests and Node.js 22/24 CI. [PR #1](https://github.com/yehia-official/FormPulse/pull/1) |
 | [AI Agent Developer Roadmap](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | Added contribution guidelines, focused issue forms, and a pull request template. [Implementation](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026/commit/022eb0ec3d76c7502e9587d6db10c5fecc1e4e69) |
 
 ## External open-source work
