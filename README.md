@@ -37,6 +37,21 @@ My work brings together **software engineering, AI-powered products, developer t
 - **Engineering quality** — Automated tests, input and schema validation, security hardening, CI pipelines, and maintainable documentation.
 - **Community & education** — Technical Leader at **GDG on Campus Al-Azhar** and Co-founder of **Spark AI Bootcamp**, focused on practical AI learning for Arabic-speaking students.
 
+## Recent engineering milestones
+
+My latest work has focused on making the products easier to understand, evaluate, adopt, and maintain — not just adding more features.
+
+| Focus | What changed |
+|---|---|
+| **Architecture-first project documentation** | Refreshed six flagship open-source repositories with project-specific animated architecture visuals, Mermaid system and workflow diagrams, practical setup and usage guidance, and clearer scope boundaries: [WorkflowGuard](https://github.com/yehia-official/workflowguard), [CartIQ SDK](https://github.com/yehia-official/cartiq-sdk-ts), [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system), [GENO](https://github.com/yehia-official/geno), [Python Prep](https://github.com/yehia-official/Python-Prep), and [ERD Craft](https://github.com/yehia-official/ERD-Craft). |
+| **Security and contributor readiness** | Added project-specific `SECURITY.md` and `CONTRIBUTING.md` guidance to CartIQ SDK, GENO, Python Prep, and ERD Craft, and added a tailored security-reporting policy to AI Creator Operating System. |
+| **WorkflowGuard v0.5.0 + security hardening** | Published the dependency-free n8n workflow preflight validator and later fixed a secret-detection blind spot involving hardcoded tokens beside n8n expressions. Added regression coverage that verifies secret values stay redacted; CI passed on Node.js 22, 24, and 26. [Security fix](https://github.com/yehia-official/workflowguard/pull/8). |
+| **GENO API reliability** | Fixed upstream timeout classification so timeouts during response-body reads and aborted fetches return the documented `504` response instead of a misleading `502`. Added integration regression tests; all Node.js 22/24/26 CI jobs passed. [Body timeout fix](https://github.com/yehia-official/geno/pull/5) · [Fetch abort fix](https://github.com/yehia-official/geno/pull/6). |
+| **Python Prep AI input validation** | Added shared server-side guards for AI-assisted code and quiz feedback: a 12,000-character code limit, bounded quiz scores, supported pacing values, and lesson-title validation. Added editor feedback and regression tests; curriculum checks, AI-input tests, TypeScript, production build, and route smoke tests all passed. [PR #8](https://github.com/yehia-official/Python-Prep/pull/8). |
+| **What comes next** | Moving WorkflowGuard toward external validation with independent n8n builders, so real-world feedback—not assumptions—guides the next improvements. No user-adoption numbers are claimed yet. |
+
+---
+
 ## Featured open-source tool
 
 <div align="center">
@@ -116,11 +131,11 @@ A selection of products and engineering work across AI-powered applications, ope
 <img src="./assets/project-erd-craft.svg" width="100%" alt="ERD Craft — visual database designer"/>
 </a>
 <h3>05 / ERD Craft</h3>
-<p><strong>Visual Database Designer</strong></p>
-<p>A browser-based tool for designing and sharing entity-relationship diagrams without an account or backend.</p>
-<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>SVG</code> <code>Canvas API</code></p>
-<p><strong>Useful features:</strong> drag-and-drop tables, relationship editing, SQL import/export, shareable URLs, PNG/JSON export, undo/redo, and auto-save.</p>
-<p><a href="https://erd-craft.vercel.app/"><strong>↗ Try ERD Craft</strong></a>　·　<a href="https://github.com/yehia-official/ERD-Craft"><strong>↗ Open-source repository</strong></a></p>
+<p><strong>Visual Database Design & Collaborative Schema Workspace</strong></p>
+<p>A database-design product with two connected experiences: a local-first browser editor for quick schema work, and a modern collaborative workspace with project accounts, live schema sync, validated editing, and server-side AI schema proposals.</p>
+<p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>Yjs</code> <code>Hocuspocus</code> <code>HTML/CSS/JavaScript</code></p>
+<p><strong>Engineering details:</strong> SQL import/export, explicit relationship-column mapping, schema health checks, Data Explorer, visual schema diffs, migration safety review, and responsive browser regression coverage.</p>
+<p><a href="https://erd-craft.vercel.app/"><strong>↗ Explore ERD Craft</strong></a>　·　<a href="https://github.com/yehia-official/ERD-Craft"><strong>↗ Open-source repository</strong></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Beyond the code</h3>
@@ -133,16 +148,23 @@ A selection of products and engineering work across AI-powered applications, ope
 </table>
 
 
-## More projects
+## Open-source projects & additional work
+
+These public repositories show different parts of my engineering work — from developer tooling and typed APIs to AI automation, learning products, and visual database design.
 
 | Project | What it is |
 |---|---|
-| [Python Prep](https://github.com/yehia-official/Python-Prep) · [Live demo](https://python-prep.netlify.app/) | A bilingual Python learning platform with 45 lessons, quizzes, and AI-assisted learning feedback. |
-| [Yehia Tech Hub](https://github.com/yehia-official/youtube) | An Arabic-first Next.js site for programming education, courses, articles, videos, and developer resources. |
+| [WorkflowGuard](https://github.com/yehia-official/workflowguard) | An n8n workflow preflight validator with a Node.js CLI and GitHub Action. Checks workflow structure, connection graphs, likely hardcoded secrets, risky HTTP settings, and literal node references. |
+| [CartIQ TypeScript SDK](https://github.com/cartiq-ai/cartiq-sdk-ts) | Upstream TypeScript SDK for the CartIQ market API. I contributed Bun and Deno runtime smoke tests and precise runtime-support documentation through [upstream PR #14](https://github.com/cartiq-ai/cartiq-sdk-ts/pull/14). |
+| [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system) | A self-hosted n8n workflow that researches opportunities, ranks them with AI, generates multi-format content, distributes outputs, and reports workflow health. |
+| [GENO](https://github.com/yehia-official/geno) | An AI-assisted automation-planning API that turns business-process descriptions into structured n8n-style workflow plans. |
+| [Python Prep](https://github.com/yehia-official/Python-Prep) · [Live demo](https://python-prep.netlify.app/) | A bilingual Python learning platform with 45 lessons, quizzes, curriculum validation, and AI-assisted learning feedback. |
+| [ERD Craft](https://github.com/yehia-official/ERD-Craft) | A visual database-design product combining a local-first editor with a collaborative Next.js workspace, validated schema editing, live sync, SQL tooling, schema review, and server-side AI schema proposals. |
 | [AI Agent Developer Roadmap 2026](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | A 25-stage, project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. |
 | [GDGC HTML Course 2026](https://github.com/yehia-official/GDGC-2026) · [Live course](https://gdgc-2026.vercel.app) | A browser-based HTML course with four parts, a consolidated reference, and practical exercises. |
 | [TypeScript Bootcamp](https://github.com/yehia-official/TypeScript-Bootcamp-Elzero) | A structured archive of TypeScript bootcamp assignments and practice. |
 | [FormPulse Enterprise Prototype](https://github.com/yehia-official/FormPulse) | A browser-based prototype for branded client intake forms and an admin-style client directory. Its local server has security regression tests; demo data only, with no production authentication or persistence. |
+
 
 
 ## Engineering improvements in my projects
@@ -153,17 +175,18 @@ These are changes made inside repositories I maintain:
 |---|---|
 | [Python Prep](https://github.com/yehia-official/Python-Prep) | Normalized Arabic and English curriculum levels, added curriculum regression validation, enforced TypeScript-safe Next.js 15 routes, and added a production build gate. [PR #1](https://github.com/yehia-official/Python-Prep/pull/1) · [PR #2](https://github.com/yehia-official/Python-Prep/pull/2) · [PR #3](https://github.com/yehia-official/Python-Prep/pull/3) |
 | [AI Creator Operating System](https://github.com/yehia-official/Ai-creator-operating-system) | Added exported-workflow structural validation and 10 unit tests for malformed graphs, duplicate IDs, credentials, and invalid connections. [PR #2](https://github.com/yehia-official/Ai-creator-operating-system/pull/2) |
-| [Yehia Tech Hub](https://github.com/yehia-official/youtube) | Removed the production-build TypeScript bypass, fixed Next.js 15 dynamic article params, and added build verification to CI. [PR #2](https://github.com/yehia-official/youtube/pull/2) |
+| [ERD Craft](https://github.com/yehia-official/ERD-Craft) | Expanded the product from a local-first diagram editor into a collaborative schema workspace, with validated editor I/O, schema diffs, migration-safety review, and responsive browser checks. [PR #6](https://github.com/yehia-official/ERD-Craft/pull/6) · [PR #11](https://github.com/yehia-official/ERD-Craft/pull/11) · [PR #14](https://github.com/yehia-official/ERD-Craft/pull/14) · [PR #17](https://github.com/yehia-official/ERD-Craft/pull/17) |
 | [FormPulse](https://github.com/yehia-official/FormPulse) | Hardened static-file path handling against traversal and symlink escapes; added 7 security regression tests and Node.js 22/24 CI. [PR #1](https://github.com/yehia-official/FormPulse/pull/1) |
 | [AI Agent Developer Roadmap](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) | Added contribution guidelines, focused issue forms, and a pull request template. [Implementation](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026/commit/022eb0ec3d76c7502e9587d6db10c5fecc1e4e69) |
 
-## External open-source work
+## External open-source contributions
 
-One existing contribution is still under review. My focus from here is improving and maintaining my own repositories rather than starting new external contributions.
+I also contribute targeted fixes and improvements to projects maintained by other teams. The entries below are merged into their upstream repositories.
 
 | Project | Contribution | Status |
 |---|---|---|
-| [Dial Coder](https://github.com/tokenshore/dial-coder) | Default discovery for both `DIAL.md` and `AGENTS.md`, ordered precedence, tests, and documentation. | [PR #118 — open](https://github.com/tokenshore/dial-coder/pull/118) |
+| [Dial Coder](https://github.com/tokenshore/dial-coder) | Added default discovery for both `DIAL.md` and `AGENTS.md`, preserved ordered precedence, and covered the behavior with tests and documentation. | [PR #118 — merged](https://github.com/tokenshore/dial-coder/pull/118) |
+| [CartIQ TypeScript SDK](https://github.com/cartiq-ai/cartiq-sdk-ts) | Added smoke tests for the built SDK on Bun and Deno, and documented exactly which runtimes CI verifies. | [PR #14 — merged](https://github.com/cartiq-ai/cartiq-sdk-ts/pull/14) |
 
 
 ## Toolkit
@@ -210,7 +233,7 @@ I'm open to meeting people who care about thoughtful engineering and useful tech
 
 <br/><br/>
 
-<sub>استمتع بالرحلة 🚀</sub>
+<sub> <h2>استمتع بالرحلة 🚀<h2></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:72E4FF,50:7C91FF,100:9C7BFF&height=120&section=footer" width="100%" alt="Portfolio footer"/>
 
