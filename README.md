@@ -233,7 +233,7 @@ I'm open to meeting people who care about thoughtful engineering and useful tech
 
 <br/><br/>
 
-<sub>استمتع بالرحلة 🚀</sub>
+<sub> <h2>استمتع بالرحلة 🚀<h2></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:72E4FF,50:7C91FF,100:9C7BFF&height=120&section=footer" width="100%" alt="Portfolio footer"/>
 
