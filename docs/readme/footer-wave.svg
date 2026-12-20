@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" role="img" aria-label="Closing banner: Yehia Mohammed, built in the open, MIT licensed, every number on this page verified against the repository on December 20 2026.">
+  <title>Closing banner — built in the open, verified against the repository</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1120"/>
+      <stop offset="1" stop-color="#0D1424"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8EF0D0"/>
+      <stop offset=".5" stop-color="#69D8FF"/>
+      <stop offset="1" stop-color="#A99AFF"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1280" height="120" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="120" fill="url(#bg)"/>
+
+    <!-- Marching top and bottom hairlines -->
+    <path d="M0 2H1280" stroke="url(#edge)" stroke-width="2.5" stroke-dasharray="46 30">
+      <animate attributeName="stroke-dashoffset" values="0;-152" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 118H1280" stroke="url(#edge)" stroke-opacity=".6" stroke-width="2.5" stroke-dasharray="46 30">
+      <animate attributeName="stroke-dashoffset" values="0;152" dur="5s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Ambient glow -->
+    <ellipse cx="640" cy="60" rx="460" ry="70" fill="#54D7D0" fill-opacity=".07" filter="url(#glow)">
+      <animate attributeName="fill-opacity" values=".05;.12;.05" dur="6s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Left monogram -->
+    <g transform="translate(48 38)">
+      <rect width="44" height="44" rx="12" fill="#142638" stroke="url(#edge)" stroke-width="2"/>
+      <text x="22" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="800" fill="#F4F7FB">Y</text>
+      <circle cx="22" cy="22" r="28" fill="none" stroke="#69D8FF" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="5 9">
+        <animateTransform attributeName="transform" type="rotate" from="360 22 22" to="0 22 22" dur="16s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Center message -->
+    <text x="640" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#F4F7FB">Built in the open · <tspan fill="url(#edge)">every number verified</tspan> against this repository</text>
+    <text x="640" y="80" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#8498AE">YEHIA MOHAMMED · MIT LICENSE · AUDITED 2026-12-20 · NO CLAIM WITHOUT A RECEIPT</text>
+
+    <!-- Live pulse -->
+    <circle cx="1216" cy="60" r="5" fill="#8EF0D0" filter="url(#glow)">
+      <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.4;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1194" y="64" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#8EF0D0">HONEST</text>
+  </g>
+</svg>

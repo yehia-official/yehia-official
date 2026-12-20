@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-label="Architecture flow: GitHub profile readers reach the GitHub edge which renders README.md from local SVG and GIF assets plus external badge CDNs; pushes and pull requests trigger three GitHub Actions workflows: profile quality validation with Python, banner GIF generation that commits back to main, and the contribution snake published to the output branch; a CI quality gate rail runs along the bottom with strict XML, link and section checks.">
+  <title>System architecture — GitHub-native delivery with a CI quality gate rail</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1120"/>
+      <stop offset="1" stop-color="#0D1526"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8EF0D0"/>
+      <stop offset=".52" stop-color="#69D8FF"/>
+      <stop offset="1" stop-color="#A99AFF"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8EF0D0"/>
+      <stop offset=".5" stop-color="#69D8FF"/>
+      <stop offset="1" stop-color="#A99AFF"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1280" height="390" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="390" fill="url(#bg)"/>
+
+    <text x="40" y="34" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="3" fill="#A99AFF">SYSTEM ARCHITECTURE · GITHUB-NATIVE, SERVER-FIRST DELIVERY</text>
+    <text x="1240" y="34" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#637E95">credentials stay server-only in Actions secrets</text>
+
+    <!-- ============ Row 1: readers → edge → render ============ -->
+    <!-- Reader -->
+    <g>
+      <rect x="40" y="60" width="190" height="74" rx="14" fill="#141F33" stroke="#69D8FF" stroke-opacity=".85"/>
+      <circle cx="70" cy="90" r="10" fill="none" stroke="#69D8FF" stroke-width="2"/>
+      <path d="M55 112c3-8 9-12 15-12s12 4 15 12" fill="none" stroke="#69D8FF" stroke-width="2" stroke-linecap="round"/>
+      <text x="96" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#F4F7FB">Readers</text>
+      <text x="96" y="108" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8498AE">recruiters · clients · peers</text>
+    </g>
+
+    <!-- Edge -->
+    <g>
+      <rect x="286" y="60" width="200" height="74" rx="14" fill="#141F33" stroke="#8EF0D0" stroke-opacity=".85"/>
+      <path d="M316 78v24M306 84h20M306 96h20" stroke="#8EF0D0" stroke-width="2" stroke-linecap="round"/>
+      <text x="342" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#F4F7FB">GitHub edge</text>
+      <text x="342" y="108" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8498AE">camo proxy · raw SVG/GIF</text>
+    </g>
+
+    <!-- Render -->
+    <g>
+      <rect x="542" y="60" width="210" height="74" rx="14" fill="#141F33" stroke="#A99AFF" stroke-opacity=".85"/>
+      <rect x="566" y="76" width="26" height="32" rx="4" fill="none" stroke="#A99AFF" stroke-width="2"/>
+      <path d="M571 84h16M571 90h16M571 96h10" stroke="#A99AFF" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="604" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#F4F7FB">README.md render</text>
+      <text x="604" y="108" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8498AE">markdown + embedded SVG</text>
+    </g>
+
+    <!-- Sources feeding render -->
+    <g>
+      <rect x="808" y="46" width="204" height="40" rx="10" fill="#0F1B2C" stroke="#47627A"/>
+      <text x="910" y="71" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#C2CEDD">assets/ · local SVG + GIF</text>
+      <rect x="808" y="94" width="204" height="40" rx="10" fill="#0F1B2C" stroke="#47627A"/>
+      <text x="910" y="119" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#C2CEDD">docs/readme/ · SMIL art</text>
+      <rect x="1058" y="70" width="182" height="40" rx="10" fill="#0F1B2C" stroke="#47627A" stroke-dasharray="5 4"/>
+      <text x="1149" y="95" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8498AE">badge CDNs (external)</text>
+    </g>
+
+    <!-- Packets row 1 -->
+    <path id="p1" d="M230 97H286" fill="none"/>
+    <path id="p2" d="M486 97H542" fill="none"/>
+    <path id="p3" d="M752 97H808" fill="none"/>
+    <circle r="4" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M230 97H286" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="4" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M486 97H542" dur="1.6s" begin=".5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="4" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M752 97H808" dur="1.6s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <!-- dashed connectors -->
+    <path d="M230 97H286M486 97H542M752 97H808" stroke="#69D8FF" stroke-opacity=".45" stroke-width="1.6" stroke-dasharray="6 7">
+      <animate attributeName="stroke-dashoffset" values="0;-26" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1012 97H1044" stroke="#8498AE" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="5 6">
+      <animate attributeName="stroke-dashoffset" values="0;-22" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1012 66h20v31M1012 114h20v-31" stroke="#8498AE" stroke-opacity=".5" stroke-width="1.4" fill="none"/>
+
+    <!-- ============ Row 2: CI workers ============ -->
+    <text x="40" y="182" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#69D8FF">CI WORKERS · GITHUB ACTIONS</text>
+
+    <!-- trigger fan-out -->
+    <path d="M647 134v18M647 152H160v14M647 152H647v14M647 152H1120v14" stroke="#69D8FF" stroke-opacity=".5" stroke-width="1.6" fill="none" stroke-dasharray="6 7">
+      <animate attributeName="stroke-dashoffset" values="0;-26" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <text x="647" y="150" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#637E95">push / pull_request → main</text>
+
+    <!-- Worker 1: validate -->
+    <g>
+      <rect x="40" y="166" width="380" height="92" rx="14" fill="#12202F" stroke="#69D8FF" stroke-opacity=".9"/>
+      <rect x="40" y="166" width="380" height="4" rx="2" fill="#69D8FF"/>
+      <text x="64" y="196" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="800" fill="#F4F7FB">profile-quality.yml</text>
+      <text x="64" y="217" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#69D8FF">python scripts/validate_profile.py</text>
+      <text x="64" y="237" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" fill="#8498AE">strict XML · local links · required sections</text>
+      <text x="396" y="196" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8EF0D0">36/36 ✓</text>
+      <text x="396" y="214" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#637E95">median 11 s</text>
+    </g>
+
+    <!-- Worker 2: banner -->
+    <g>
+      <rect x="452" y="166" width="390" height="92" rx="14" fill="#12202F" stroke="#8EF0D0" stroke-opacity=".9"/>
+      <rect x="452" y="166" width="390" height="4" rx="2" fill="#8EF0D0"/>
+      <text x="476" y="196" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="800" fill="#F4F7FB">profile-banner-gif.yml</text>
+      <text x="476" y="217" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8EF0D0">CairoSVG + Pillow → commit GIF</text>
+      <text x="476" y="237" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" fill="#8498AE">path-filtered · writes only assets/profile-hero.gif</text>
+      <text x="818" y="196" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8EF0D0">3/3 ✓</text>
+      <text x="818" y="214" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#637E95">median 20 s</text>
+    </g>
+
+    <!-- Worker 3: snake -->
+    <g>
+      <rect x="874" y="166" width="366" height="92" rx="14" fill="#12202F" stroke="#A99AFF" stroke-opacity=".9"/>
+      <rect x="874" y="166" width="366" height="4" rx="2" fill="#A99AFF"/>
+      <text x="898" y="196" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="800" fill="#F4F7FB">snake.yml</text>
+      <text x="898" y="217" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#B9ADFF">Platane/snk → output branch</text>
+      <text x="898" y="237" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" fill="#8498AE">daily cron + push · gh-pages publish</text>
+      <text x="1216" y="196" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8EF0D0">191/191 ✓</text>
+      <text x="1216" y="214" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#637E95">median 23 s</text>
+    </g>
+
+    <!-- worker packets -->
+    <circle r="3.6" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M647 152H160V166" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.6" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M647 152V166" dur="1.4s" begin=".4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.6" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M647 152H1120V166" dur="1.8s" begin=".8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- ============ Row 3: stores ============ -->
+    <text x="40" y="292" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#8EF0D0">STORES · GIT, NOT A DATABASE</text>
+
+    <g>
+      <rect x="40" y="304" width="360" height="56" rx="12" fill="#0F1B2C" stroke="#47627A"/>
+      <text x="64" y="329" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#F4F7FB">main branch</text>
+      <text x="64" y="348" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8498AE">README · assets · docs · workflows</text>
+      <text x="376" y="337" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#C2CEDD">45 commits</text>
+    </g>
+    <g>
+      <rect x="440" y="304" width="360" height="56" rx="12" fill="#0F1B2C" stroke="#47627A"/>
+      <text x="464" y="329" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#F4F7FB">output branch</text>
+      <text x="464" y="348" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8498AE">generated snake SVGs only</text>
+      <text x="776" y="337" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#C2CEDD">2 files</text>
+    </g>
+    <g>
+      <rect x="840" y="304" width="400" height="56" rx="12" fill="#0F1B2C" stroke="#47627A" stroke-dasharray="5 4"/>
+      <text x="864" y="329" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#F4F7FB">Actions secrets</text>
+      <text x="864" y="348" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8498AE">GITHUB_TOKEN auto · no PAT in repo</text>
+      <text x="1216" y="337" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8EF0D0">server-only</text>
+    </g>
+
+    <!-- worker → store packets -->
+    <path d="M230 258v46M647 258v46M1057 258v46" stroke="#8EF0D0" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="6 7" fill="none">
+      <animate attributeName="stroke-dashoffset" values="0;-26" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <circle r="3.4" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M230 258v46" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.4" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M647 258v46" dur="1.5s" begin=".5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.4" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M1057 258v46" dur="1.5s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- ============ CI quality gate rail ============ -->
+    <rect x="40" y="374" width="1200" height="4" rx="2" fill="url(#rail)"/>
+    <rect x="40" y="368" width="240" height="16" rx="8" fill="#0D1626"/>
+    <text x="160" y="380" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.6" fill="#8EF0D0">CI QUALITY GATE RAIL</text>
+    <circle r="4" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M40 376H1240" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="916" y="366" width="324" height="20" rx="10" fill="#0D1626"/>
+    <text x="1232" y="380" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#8498AE">strict XML → links → sections → green badge</text>
+  </g>
+</svg>
