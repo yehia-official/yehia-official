@@ -13,7 +13,7 @@
 
 <br/>
 
-<a href="#executive-summary">Summary</a> · <a href="#snapshot">Snapshot</a> · <a href="#selected-work">Visual Tour</a> · <a href="#story">Story</a> · <a href="#engineering">Engineering</a> · <a href="#architecture">Architecture</a> · <a href="#toolkit">Toolkit</a> · <a href="#proof">Proof</a> · <a href="#work-together">Work Together</a> · <a href="#security-scope">Verification</a> · <a href="#developer-guide">Dev Guide</a>
+<a href="#snapshot">Snapshot</a> · <a href="#selected-work">Visual Tour</a> · <a href="#story">Story</a> · <a href="#engineering">Engineering</a> · <a href="#architecture">Architecture</a> · <a href="#toolkit">Toolkit</a> · <a href="#proof">Proof</a> · <a href="#work-together">Work Together</a> · <a href="#security-scope">Verification</a> · <a href="#developer-guide">Dev Guide</a>
 
 </div>
 
