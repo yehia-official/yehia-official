@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-label="Build journey timeline drawing itself: July 25 2026 initial commit with 15 files, August 2 README iteration, December 15 visual portfolio plus pull requests 6, 8, 10, 11 and 12, December 16 milestone updates, December 18 pull request 14 merged as the latest pull request, ending December 19 at the current head commit.">
+  <title>Build journey — from first commit to latest merged pull request</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1120"/>
+      <stop offset="1" stop-color="#0D1626"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8EF0D0"/>
+      <stop offset=".5" stop-color="#69D8FF"/>
+      <stop offset="1" stop-color="#A99AFF"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1280" height="280" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="280" fill="url(#bg)"/>
+    <path d="M40 44H1240" stroke="#9BB6D4" stroke-opacity=".06"/>
+    <text x="40" y="34" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="3" fill="#69D8FF">THE COMPLETE STORY · ZERO → PRODUCTION</text>
+    <text x="1240" y="34" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#637E95">45 commits · 6 merged PRs · 2026</text>
+
+    <!-- Track -->
+    <path d="M80 150H1200" stroke="#22344A" stroke-width="4" stroke-linecap="round"/>
+    <path id="journey" d="M80 150H1200" stroke="url(#track)" stroke-width="4" stroke-linecap="round"
+          stroke-dasharray="1120" stroke-dashoffset="1120">
+      <animate attributeName="stroke-dashoffset" from="1120" to="0" dur="3.2s" fill="freeze" begin="0.2s"/>
+    </path>
+    <!-- Marching ants over the drawn track -->
+    <path d="M80 150H1200" stroke="#EAF6FF" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="10 16">
+      <animate attributeName="stroke-dashoffset" values="0;-52" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+    <!-- Laser head -->
+    <circle r="6" fill="#EAF6FF" filter="url(#glow)">
+      <animateMotion path="M80 150H1200" dur="3.2s" begin="0.2s" fill="freeze"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.9;1" dur="3.4s" begin="0.2s" fill="freeze"/>
+    </circle>
+
+    <!-- Chapters -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif">
+      <!-- 1: first commit -->
+      <g>
+        <circle cx="80" cy="150" r="9" fill="#0D1626" stroke="#8EF0D0" stroke-width="3"/>
+        <circle cx="80" cy="150" r="14" fill="none" stroke="#8EF0D0" stroke-opacity=".5">
+          <animate attributeName="r" values="10;18" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values=".7;0" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+        </circle>
+        <text x="80" y="112" text-anchor="middle" font-size="14" font-weight="800" fill="#F4F7FB">First commit</text>
+        <text x="80" y="196" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8EF0D0">2026-07-25</text>
+        <text x="80" y="214" text-anchor="middle" font-size="11.5" fill="#8498AE">15 files · 1,053 lines</text>
+      </g>
+      <!-- 2: august iteration -->
+      <g>
+        <circle cx="300" cy="150" r="9" fill="#0D1626" stroke="#69D8FF" stroke-width="3"/>
+        <text x="300" y="112" text-anchor="middle" font-size="14" font-weight="800" fill="#F4F7FB">README iteration</text>
+        <text x="300" y="196" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#69D8FF">2026-08-02</text>
+        <text x="300" y="214" text-anchor="middle" font-size="11.5" fill="#8498AE">5 refinement commits</text>
+      </g>
+      <!-- 3: dec 15 visual era -->
+      <g>
+        <circle cx="540" cy="150" r="9" fill="#0D1626" stroke="#8EF0D0" stroke-width="3"/>
+        <text x="540" y="112" text-anchor="middle" font-size="14" font-weight="800" fill="#F4F7FB">Visual portfolio era</text>
+        <text x="540" y="196" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8EF0D0">2026-12-15</text>
+        <text x="540" y="214" text-anchor="middle" font-size="11.5" fill="#8498AE">PRs #6 #8 #10 #11 #12 · 32 commits</text>
+      </g>
+      <!-- 4: dec 16 milestones -->
+      <g>
+        <circle cx="780" cy="150" r="9" fill="#0D1626" stroke="#69D8FF" stroke-width="3"/>
+        <text x="780" y="112" text-anchor="middle" font-size="14" font-weight="800" fill="#F4F7FB">Milestone log</text>
+        <text x="780" y="196" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#69D8FF">2026-12-16</text>
+        <text x="780" y="214" text-anchor="middle" font-size="11.5" fill="#8498AE">Reliability &amp; security record</text>
+      </g>
+      <!-- 5: dec 18 latest PR -->
+      <g>
+        <circle cx="1010" cy="150" r="9" fill="#0D1626" stroke="#A99AFF" stroke-width="3"/>
+        <circle cx="1010" cy="150" r="14" fill="none" stroke="#A99AFF" stroke-opacity=".55">
+          <animate attributeName="r" values="10;19" dur="2.2s" begin="3s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values=".75;0" dur="2.2s" begin="3s" repeatCount="indefinite"/>
+        </circle>
+        <text x="1010" y="112" text-anchor="middle" font-size="14" font-weight="800" fill="#F4F7FB">PR #14 merged</text>
+        <text x="1010" y="196" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#A99AFF">2026-12-18</text>
+        <text x="1010" y="214" text-anchor="middle" font-size="11.5" fill="#8498AE">Latest merged pull request</text>
+      </g>
+      <!-- 6: head -->
+      <g>
+        <rect x="1178" y="138" width="24" height="24" rx="7" fill="#142638" stroke="#8EF0D0" stroke-width="2.5"/>
+        <path d="M1184 150l4 4 8-9" fill="none" stroke="#8EF0D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1190" y="112" text-anchor="middle" font-size="14" font-weight="800" fill="#F4F7FB">Head</text>
+        <text x="1190" y="196" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8EF0D0">f73bcdf</text>
+        <text x="1190" y="214" text-anchor="middle" font-size="11.5" fill="#8498AE">2026-12-19</text>
+      </g>
+    </g>
+
+    <text x="40" y="256" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#637E95">Every chapter below links to real, merged pull requests — nothing on this page is a claim without a receipt.</text>
+  </g>
+</svg>

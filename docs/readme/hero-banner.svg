@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Yehia Mohammed profile hero banner: I build things that move ideas, with a live GitHub status indicator, the Understand-Build-Improve build loop emblem, and a ribbon of verified repository metrics: 45 commits, 6 merged pull requests, 230 of 230 CI runs green, 3 active workflows, MIT licensed.">
+  <title>Yehia Mohammed — Software Engineer, AI Product Builder and Tech Educator</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D17"/>
+      <stop offset=".58" stop-color="#101827"/>
+      <stop offset="1" stop-color="#0B1420"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8EF0D0"/>
+      <stop offset=".52" stop-color="#69D8FF"/>
+      <stop offset="1" stop-color="#A99AFF"/>
+    </linearGradient>
+    <linearGradient id="edgeDiag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8EF0D0"/>
+      <stop offset=".52" stop-color="#69D8FF"/>
+      <stop offset="1" stop-color="#A99AFF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A2A3D"/>
+      <stop offset="1" stop-color="#111D2D"/>
+    </linearGradient>
+    <radialGradient id="auraMint">
+      <stop offset="0" stop-color="#54D7D0" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#54D7D0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraViolet">
+      <stop offset="0" stop-color="#A99AFF" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#A99AFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9BB6D4" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1280" height="440" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="440" fill="url(#bg)"/>
+    <rect width="1280" height="440" fill="url(#grid)"/>
+    <ellipse cx="1130" cy="170" rx="330" ry="250" fill="url(#auraMint)" filter="url(#soft)">
+      <animate attributeName="opacity" values=".65;1;.65" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="150" cy="420" rx="320" ry="230" fill="url(#auraViolet)" filter="url(#soft)">
+      <animate attributeName="opacity" values=".5;1;.5" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M848 0V440" stroke="#B5C8E0" stroke-opacity=".08" stroke-dasharray="3 9"/>
+
+    <!-- Logo monogram with slowly rotating dashed ring -->
+    <g transform="translate(64 46)">
+      <rect width="46" height="46" rx="13" fill="#142638" stroke="url(#edgeDiag)" stroke-width="2"/>
+      <text x="23" y="31" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#F4F7FB">Y</text>
+      <circle cx="23" cy="23" r="30" fill="none" stroke="#69D8FF" stroke-opacity=".55" stroke-width="1.4" stroke-dasharray="6 10">
+        <animateTransform attributeName="transform" type="rotate" from="0 23 23" to="360 23 23" dur="14s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text x="126" y="64" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="3.4" fill="#A9BBD0">YEHIA MOHAMMED  /  PERSONAL BUILD SPACE</text>
+    <text x="127" y="83" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="12.5" fill="#637E95">GitHub profile repository · automated since July 2026</text>
+
+    <!-- Live status pill -->
+    <g>
+      <rect x="1024" y="44" width="200" height="32" rx="16" fill="#0F2320" stroke="#8EF0D0" stroke-opacity=".55"/>
+      <circle cx="1046" cy="60" r="4" fill="#8EF0D0">
+        <animate attributeName="r" values="3.4;5.4;3.4" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;.45;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1060" y="64" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#8EF0D0">LIVE · VERIFIED 2026-12-20</text>
+    </g>
+
+    <!-- Editorial headline -->
+    <text x="64" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="57" font-weight="800" letter-spacing="-2.4" fill="#F4F7FB">I build things</text>
+    <text x="64" y="232" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="57" font-weight="800" letter-spacing="-2.4" fill="#F4F7FB">that <tspan fill="url(#edge)">move ideas</tspan></text>
+    <text x="66" y="272" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="16.5" font-weight="600" fill="#C2CEDD">Software Engineer <tspan fill="#60758E">/</tspan> AI Product Builder <tspan fill="#60758E">/</tspan> Tech Educator</text>
+    <text x="66" y="302" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#8498AE">Building useful products. Exploring AI. Making technology easier to understand.</text>
+
+    <!-- Signature emblem: the real Build Loop from the product hero -->
+    <g>
+      <rect x="880" y="96" width="344" height="212" rx="18" fill="url(#card)" stroke="#47627A" stroke-opacity=".75"/>
+      <rect x="880" y="96" width="344" height="4" rx="2" fill="url(#edge)"/>
+      <text x="904" y="126" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2" fill="#8DA5BC">THE BUILD LOOP</text>
+      <text x="1200" y="126" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#637E95">01 / 03</text>
+
+      <path d="M924 163v20" stroke="#54728A" stroke-width="1.5" stroke-dasharray="3 4">
+        <animate attributeName="stroke-dashoffset" values="0;-14" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M924 209v20" stroke="#54728A" stroke-width="1.5" stroke-dasharray="3 4">
+        <animate attributeName="stroke-dashoffset" values="0;-14" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="3" fill="#8EF0D0">
+        <animate attributeName="cy" values="163;183" dur="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3" fill="#69D8FF">
+        <animate attributeName="cy" values="209;229" dur="1.7s" begin=".85s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.7s" begin=".85s" repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="924" cy="150" r="13" fill="#193C42" stroke="#70E1C6"/>
+      <path d="M918 150l4 4 8-9" fill="none" stroke="#8EF0D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="924" cy="150" r="17" fill="none" stroke="#8EF0D0" stroke-opacity=".6">
+        <animate attributeName="r" values="14;21" dur="3.6s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values=".7;0" dur="3.6s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="950" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#F0F5FA">Understand</text>
+
+      <circle cx="924" cy="196" r="13" fill="#183549" stroke="#69D8FF"/>
+      <path d="M917 196h14M924 189v14" stroke="#8CE3FF" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="924" cy="196" r="17" fill="none" stroke="#69D8FF" stroke-opacity=".6">
+        <animate attributeName="r" values="14;21" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values=".7;0" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="950" y="202" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#F0F5FA">Build</text>
+
+      <circle cx="924" cy="242" r="13" fill="#292A4A" stroke="#A99AFF"/>
+      <path d="M918 242l4 4 8-9" fill="none" stroke="#B9ADFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="924" cy="242" r="17" fill="none" stroke="#A99AFF" stroke-opacity=".6">
+        <animate attributeName="r" values="14;21" dur="3.6s" begin="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values=".7;0" dur="3.6s" begin="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="950" y="248" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#F0F5FA">Improve</text>
+
+      <text x="904" y="288" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#637E95">SHIPPED WITH CI GATES ON EVERY PUSH</text>
+    </g>
+
+    <!-- Corner markers -->
+    <g fill="none" stroke="#7892A8" stroke-opacity=".38" stroke-width="1.2">
+      <path d="M30 54V30h24M1226 30h24v24M30 386v24h24M1226 410h24v-24"/>
+    </g>
+
+    <!-- Verified metrics ribbon -->
+    <path d="M0 376H1280" stroke="#B5C8E0" stroke-opacity=".12"/>
+    <rect x="0" y="377" width="1280" height="63" fill="#0A1220" fill-opacity=".72"/>
+    <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#C2CEDD" text-anchor="middle">
+      <text x="150" y="414">45 COMMITS · MAIN</text>
+      <text x="420" y="414">6 MERGED PULL REQUESTS</text>
+      <text x="660" y="414" fill="#8EF0D0">230 / 230 RUNS GREEN</text>
+      <text x="900" y="414">3 ACTIVE WORKFLOWS</text>
+      <text x="1140" y="414">MIT · SINCE JUL 2026</text>
+    </g>
+    <g fill="#69D8FF" fill-opacity=".8">
+      <circle cx="272" cy="410" r="2.6"/>
+      <circle cx="556" cy="410" r="2.6"/>
+      <circle cx="792" cy="410" r="2.6"/>
+      <circle cx="1022" cy="410" r="2.6"/>
+    </g>
+  </g>
+</svg>

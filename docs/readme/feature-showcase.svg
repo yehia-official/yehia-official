@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="264" viewBox="0 0 1280 264" role="img" aria-label="Signature engineering showcase: the profile banner pipeline. A 7,485 byte SVG renders through CairoSVG into twelve frames at 1600 by 500 pixels, quantized to a shared 256 colour palette, producing a 3,621,976 byte animated GIF. Beside it, the validation gate: strict XML parsing of every SVG, local link checks and required section checks, with measured CI medians of 11 seconds for validation, 20 seconds for banner generation and 23 seconds for the contribution snake, all green.">
+  <title>Signature engineering — banner pipeline and validation gate with measured CI benchmarks</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1120"/>
+      <stop offset="1" stop-color="#0E1830"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8EF0D0"/>
+      <stop offset=".52" stop-color="#69D8FF"/>
+      <stop offset="1" stop-color="#A99AFF"/>
+    </linearGradient>
+    <linearGradient id="cardA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16283C"/>
+      <stop offset="1" stop-color="#101D2E"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1280" height="264" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="264" fill="url(#bg)"/>
+    <text x="40" y="36" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="3" fill="#8EF0D0">SIGNATURE ENGINEERING · BANNER PIPELINE + VALIDATION GATE</text>
+    <text x="1240" y="36" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#637E95">measured in GitHub Actions · 2026-12-20</text>
+
+    <!-- Left card: pipeline -->
+    <g>
+      <rect x="40" y="56" width="740" height="168" rx="16" fill="url(#cardA)" stroke="#47627A" stroke-opacity=".7"/>
+      <rect x="40" y="56" width="740" height="4" rx="2" fill="url(#edge)"/>
+      <text x="64" y="86" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#F4F7FB">One source of truth → animated artifact</text>
+
+      <!-- Node 1: source SVG -->
+      <g>
+        <rect x="64" y="104" width="150" height="94" rx="12" fill="#0D1626" stroke="#69D8FF" stroke-opacity=".8"/>
+        <text x="139" y="130" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#69D8FF">SOURCE SVG</text>
+        <text x="139" y="154" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="800" fill="#F4F7FB">profile-hero.svg</text>
+        <text x="139" y="176" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8498AE">7,485 B · 1600×500</text>
+        <text x="139" y="192" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#637E95">pure SMIL, zero fonts</text>
+      </g>
+
+      <!-- Arrow 1 -->
+      <path d="M222 151H266" stroke="url(#edge)" stroke-width="2.5"/>
+      <path d="M260 145l8 6-8 6" fill="none" stroke="#8EF0D0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle r="3.4" fill="#EAF6FF" filter="url(#glow)">
+        <animateMotion path="M222 151H266" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Node 2: render -->
+      <g>
+        <rect x="272" y="104" width="150" height="94" rx="12" fill="#0D1626" stroke="#8EF0D0" stroke-opacity=".8"/>
+        <text x="347" y="130" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#8EF0D0">RENDER + QUANTIZE</text>
+        <text x="347" y="154" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="800" fill="#F4F7FB">CairoSVG + Pillow</text>
+        <text x="347" y="176" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8498AE">12 frames · 120 ms</text>
+        <text x="347" y="192" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#637E95">shared 256-colour palette</text>
+      </g>
+
+      <!-- Arrow 2 -->
+      <path d="M430 151H474" stroke="url(#edge)" stroke-width="2.5"/>
+      <path d="M468 145l8 6-8 6" fill="none" stroke="#69D8FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle r="3.4" fill="#EAF6FF" filter="url(#glow)">
+        <animateMotion path="M430 151H474" dur="1.5s" begin=".35s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Node 3: output GIF -->
+      <g>
+        <rect x="480" y="104" width="150" height="94" rx="12" fill="#0D1626" stroke="#A99AFF" stroke-opacity=".8"/>
+        <text x="555" y="130" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#A99AFF">OUTPUT GIF</text>
+        <text x="555" y="154" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="800" fill="#F4F7FB">profile-hero.gif</text>
+        <text x="555" y="176" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8498AE">3,621,976 B · 1600×500</text>
+        <text x="555" y="192" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#637E95">Floyd–Steinberg dither</text>
+      </g>
+
+      <!-- Arrow 3 to badge -->
+      <path d="M638 151H672" stroke="url(#edge)" stroke-width="2.5"/>
+      <circle r="3.4" fill="#EAF6FF" filter="url(#glow)">
+        <animateMotion path="M638 151H672" dur="1.2s" begin=".7s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- CI guard badge -->
+      <g>
+        <rect x="676" y="118" width="88" height="66" rx="12" fill="#13241F" stroke="#8EF0D0"/>
+        <path d="M706 146l7 7 14-16" fill="none" stroke="#8EF0D0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <animate attributeName="stroke-dasharray" values="0 40;40 0" dur="1.4s" begin="1s" fill="freeze"/>
+        </path>
+        <text x="720" y="176" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#8EF0D0">CI-VERIFIED</text>
+      </g>
+      <text x="64" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" fill="#637E95">Workflow regenerates the GIF only when the SVG or script changes, then fails if dimensions or frame count regress.</text>
+    </g>
+
+    <!-- Right card: measured benchmarks -->
+    <g>
+      <rect x="800" y="56" width="440" height="168" rx="16" fill="url(#cardA)" stroke="#47627A" stroke-opacity=".7"/>
+      <rect x="800" y="56" width="440" height="4" rx="2" fill="url(#edge)"/>
+      <text x="824" y="86" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#F4F7FB">Measured CI benchmarks</text>
+      <text x="1216" y="86" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#637E95">median of real runs</text>
+
+      <!-- bars -->
+      <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11">
+        <text x="824" y="116" fill="#C2CEDD">validate_profile.py</text>
+        <rect x="984" y="107" width="150" height="11" rx="5.5" fill="#1B2A3E"/>
+        <rect x="984" y="107" width="82" height="11" rx="5.5" fill="#69D8FF">
+          <animate attributeName="width" values="0;82" dur="1.1s" begin="0.4s" fill="freeze"/>
+        </rect>
+        <text x="1216" y="116" text-anchor="end" font-weight="700" fill="#69D8FF">11 s</text>
+
+        <text x="824" y="146" fill="#C2CEDD">banner GIF build</text>
+        <rect x="984" y="137" width="150" height="11" rx="5.5" fill="#1B2A3E"/>
+        <rect x="984" y="137" width="112" height="11" rx="5.5" fill="#8EF0D0">
+          <animate attributeName="width" values="0;112" dur="1.1s" begin="0.7s" fill="freeze"/>
+        </rect>
+        <text x="1216" y="146" text-anchor="end" font-weight="700" fill="#8EF0D0">20 s</text>
+
+        <text x="824" y="176" fill="#C2CEDD">snake render</text>
+        <rect x="984" y="167" width="150" height="11" rx="5.5" fill="#1B2A3E"/>
+        <rect x="984" y="167" width="130" height="11" rx="5.5" fill="#A99AFF">
+          <animate attributeName="width" values="0;130" dur="1.1s" begin="1s" fill="freeze"/>
+        </rect>
+        <text x="1216" y="176" text-anchor="end" font-weight="700" fill="#A99AFF">23 s</text>
+      </g>
+
+      <path d="M824 194H1216" stroke="#B5C8E0" stroke-opacity=".14"/>
+      <text x="824" y="214" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8EF0D0">230 / 230 runs green</text>
+      <text x="1216" y="214" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="11" fill="#8498AE">36 + 3 + 191 across 3 workflows</text>
+    </g>
+
+    <text x="40" y="248" font-family="system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#637E95">Trade-off, stated honestly: the committed GIF adds ~3.5 MB to a ~4.8 MB repository — accepted so the profile renders instantly without waiting on a build.</text>
+  </g>
+</svg>
