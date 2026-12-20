@@ -19,20 +19,6 @@
 
 ---
 
-<a id="executive-summary"></a>
-<details>
-<summary><strong>Executive Summary</strong> — English / العربية</summary>
-
-<br/>
-
-**English.** This repository is my GitHub profile built as an engineering artifact rather than a decorated landing page. CI parses every SVG as strict XML, resolves every relative link, and enforces a three-section content contract on each push — 230 of 230 runs of the active workflows are green. The banner above is generated from committed source by committed code, and every number on this page is traceable to `git log`, the GitHub API, or an Actions run. It serves four audiences: **recruiters** who need receipts, **clients and companies** who need shipped product work, **engineers** who want architecture and ledgers, and **Arabic-speaking learners** reached through the linked education work.
-
-**العربية.** هذا المستودع هو ملفي الشخصي على GitHub مصاغًا كقطعة هندسية، لا كصفحة تجميلية. تتحقق خطوات النشر الآلية من كل ملف SVG كـ XML صالح، ومن وجود كل رابط نسبي، ومن وجود الأقسام المطلوبة في الصفحة مع كل عملية دفع — ونسبة النجاح 230 من 230 عملية لثلاث سير عمل نشطة. البانر أعلاه مولَّد من ملف مصدر محفوظ عبر كود محفوظ أيضًا، وكل رقم في الصفحة يمكن رجوعه إلى سجل Git أو واجهة GitHub API أو سجل عمليات Actions. تخدم الصفحة أربعة جمهور: **الموظفون ومسؤولو التوظيف** الذين يحتاجون أدلة، **العملاء والشركات** الذين يريدون أعمال منتج مُسلَّمة، **المهندسون** الذين يريدون الهيكلية وسجلات الدمج، و** المتعلمون الناطقون بالعربية** المستفيدون من أعمال التعليم الموصولة هنا.
-
-</details>
-
----
-
 <a id="snapshot"></a>
 ## Executive Snapshot
 
