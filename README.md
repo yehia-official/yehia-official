@@ -4,6 +4,8 @@
 
 <br/>
 
+<p align="center"><strong>Product engineering · Applied AI · Dependable systems</strong></p>
+
 <a href="https://yehiaofficial0.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/yehia-mohammed-1518a1222/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:yahiamohammedyup@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -32,30 +34,29 @@
 
 ## Who I am
 
-I'm a **Software Engineer and AI Product Builder** focused on turning real problems into useful, dependable software.
+I'm a **Software Engineer and AI Product Builder** working where product engineering, applied AI, and reliable systems meet.
 
-I enjoy working across the full product lifecycle: understanding the problem, shaping the system, building the application and its data layer, integrating AI where it adds value, and improving the product after it ships.
+I take products from problem framing and architecture through implementation, data and API design, AI integration, testing, and release. I care about what happens beyond the happy path: clear contracts, safe defaults, useful diagnostics, predictable failures, and systems people can maintain.
 
-My work brings together **software engineering, AI-powered products, developer tools, workflow automation, and technical education**. I'm particularly interested in **AI in Education** and building technology that makes learning more practical and accessible.
+I build across three connected areas:
 
-- **Product engineering** — Full-stack applications, APIs, data modelling, authentication, access control, and product workflows.
-- **AI product building** — Practical LLM-powered features, AI-assisted learning experiences, and automation.
-- **Engineering quality** — Automated tests, input and schema validation, security hardening, CI pipelines, and maintainable documentation.
-- **Learning and community** — Turning technical concepts into structured learning experiences and sharing what I learn.
+- **Software products** — full-stack applications, APIs, database modelling, authentication, access control, and collaboration.
+- **Applied AI** — LLM-backed product features, structured model outputs, research automation, and AI-assisted learning experiences.
+- **Developer infrastructure** — CLI tools, workflow automation, validation, security checks, test suites, and CI.
 
-## Engineering milestones
+My particular interest is **AI in Education**: using AI to support understanding, practice, and feedback while keeping learning outcomes—not automation for its own sake—at the centre.
 
-Recent work has focused on making products safer, easier to maintain, and more reliable — not just adding features.
+## Engineering work, with evidence
 
-| Focus | What changed |
+I try to make engineering decisions visible in the implementation and verifiable in tests.
+
+| Engineering challenge | What I built or improved |
 |---|---|
-| **WorkflowGuard security** | Closed a secret-detection blind spot involving hardcoded tokens beside n8n expressions. Added regression coverage that verifies secret values stay redacted. [PR #8](https://github.com/yehia-official/workflowguard/pull/8) |
-| **GENO API reliability** | Fixed timeout handling during response-body reads and aborted fetches, returning the documented `504` response instead of a misleading `502`. Added integration regression tests. [PR #5](https://github.com/yehia-official/geno/pull/5) · [PR #6](https://github.com/yehia-official/geno/pull/6) |
-| **Python Prep input validation** | Added server-side bounds and validation for AI-assisted code and quiz feedback, with editor feedback and regression tests. [PR #8](https://github.com/yehia-official/Python-Prep/pull/8) |
-| **ERD Craft schema workspace** | Expanded the editor with validated schema I/O, schema diffs, migration-safety review, and responsive browser regression coverage. [PR #6](https://github.com/yehia-official/ERD-Craft/pull/6) · [PR #11](https://github.com/yehia-official/ERD-Craft/pull/11) · [PR #14](https://github.com/yehia-official/ERD-Craft/pull/14) · [PR #17](https://github.com/yehia-official/ERD-Craft/pull/17) |
-| **FormPulse server hardening** | Hardened static-file handling against traversal and symlink escapes; added 7 security regression tests and Node.js 22/24 CI. [PR #1](https://github.com/yehia-official/FormPulse/pull/1) |
-
----
+| **AI boundaries and API reliability** | GENO keeps provider credentials server-side, validates generated plans against a response contract, and applies input and request controls. I also fixed timeout and aborted-response handling so the API returns its documented `504` behavior, with integration regression tests. [PR #5](https://github.com/yehia-official/geno/pull/5) · [PR #6](https://github.com/yehia-official/geno/pull/6) |
+| **Workflow safety** | WorkflowGuard checks n8n structure and connection graphs, risky HTTP settings, literal references to missing nodes, and likely hardcoded secrets—without printing detected values. [PR #8](https://github.com/yehia-official/workflowguard/pull/8) |
+| **Schema integrity** | ERD Craft gained validated schema workflows, schema diffs, migration-safety review, collaboration improvements, and browser regression coverage. [PR #6](https://github.com/yehia-official/ERD-Craft/pull/6) · [PR #11](https://github.com/yehia-official/ERD-Craft/pull/11) · [PR #14](https://github.com/yehia-official/ERD-Craft/pull/14) · [PR #17](https://github.com/yehia-official/ERD-Craft/pull/17) |
+| **AI-assisted learning validation** | Python Prep added server-side bounds and validation for AI-assisted code and quiz feedback, with regression coverage. [PR #8](https://github.com/yehia-official/Python-Prep/pull/8) |
+| **Safer file serving** | FormPulse now rejects traversal paths and symlink escapes, backed by seven security regression tests and Node.js 22/24 CI. [PR #1](https://github.com/yehia-official/FormPulse/pull/1) |
 
 ## Featured open-source tool
 
@@ -103,7 +104,7 @@ A selection of products and engineering work across database design, AI automati
 
 **Visual Database Design & Collaborative Schema Workspace**
 
-A database-design product combining a local-first browser editor with a modern collaborative workspace. It supports validated schema editing, live sync, SQL tooling, schema review, and server-side AI schema proposals.
+A database-design product with two workflows: a no-account browser editor for visual modelling and SQL import/export, plus an authenticated collaborative workspace. The modern platform combines validated schema editing, Supabase-backed access control, server-side AI schema proposals, and Yjs/Hocuspocus real-time collaboration.
 
 `Next.js` `React` `TypeScript` `Supabase` `Yjs` `Hocuspocus`
 
@@ -118,7 +119,7 @@ A database-design product combining a local-first browser editor with a modern c
 
 **Research-to-Content Automation**
 
-A self-hosted n8n workflow that researches content opportunities, ranks them, generates a multi-format content pack, distributes outputs, and reports workflow health.
+A configurable, self-hosted n8n workflow template. It collects signals from nine research sources, ranks and selects one opportunity per run, generates a nine-format content pack, and routes outputs to connected storage and reporting tools. It is designed to be configured and operated by its owner—not a hosted SaaS or hands-off publishing service.
 
 `n8n` `LLMs` `APIs` `Automation`
 
@@ -130,8 +131,8 @@ A self-hosted n8n workflow that researches content opportunities, ranks them, ge
 
 | Project | What it is | Links |
 |---|---|---|
-| **Python Prep** | A bilingual Python learning experience with structured lessons, interactive quizzes, practice, and AI-assisted explanations and study feedback. | [GitHub](https://github.com/yehia-official/Python-Prep) · [Live demo](https://python-prep.netlify.app/) |
-| **GENO** | A Node.js API boundary for an AI-assisted automation advisor. It keeps the provider credential server-side and validates model output before returning structured automation plans. | [GitHub](https://github.com/yehia-official/geno) |
+| **Python Prep** | A bilingual Python learning experience with a 45-lesson curriculum across three stages, interactive quizzes, code examples, and AI-assisted explanations and pacing feedback. Its AI code-output preview is guidance, not sandboxed Python execution. | [GitHub](https://github.com/yehia-official/Python-Prep) · [Live demo](https://python-prep.netlify.app/) |
+| **GENO** | A Node.js/Express API boundary for an AI automation advisor. It keeps Anthropic credentials server-side, applies request controls, validates model output against a structured contract, and returns predictable API errors. It is the backend service—not an automation runner. | [GitHub](https://github.com/yehia-official/geno) |
 | **FormPulse** | A client-intake portal prototype with branded questionnaires, a demo admin dashboard, and a hardened local static server. Demo data only; no production authentication or persistence. | [GitHub](https://github.com/yehia-official/FormPulse) |
 | **AI Agent Developer Roadmap 2026** | A project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. | [GitHub](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) |
 
