@@ -28,7 +28,7 @@
 
 <div align="center">
 
-[ **Who I am** ](#who-i-am)　·　[ **Selected Work** ](#selected-work)　·　[ **Engineering** ](#engineering-milestones)　·　[ **Open Source** ](#open-source-contributions)　·　[ **Toolkit** ](#toolkit)　·　[ **Connect** ](#lets-connect)
+[ **Who I am** ](#who-i-am)　·　[ **Selected Work** ](#selected-work)　·　[ **Engineering** ](#engineering-work-with-evidence)　·　[ **Open Source** ](#open-source-contributions)　·　[ **Toolkit** ](#toolkit)　·　[ **Connect** ](#lets-connect)
 
 </div>
 
@@ -72,10 +72,9 @@ I try to make engineering decisions visible in the implementation and verifiable
 
 A workflow can be valid JSON and still be unsafe to ship.
 
-**WorkflowGuard** is a lightweight, dependency-free preflight validator for exported n8n workflows. It checks workflow structure and connection graphs, detects likely hardcoded secrets without exposing their values, audits risky HTTP Request settings, and flags literal references to nodes that may have been deleted or renamed.
+**WorkflowGuard** is a published, dependency-free preflight validator for exported n8n workflow JSON. It complements the normal n8n editing and import process by checking issues that are useful to catch before review, import, or deployment: malformed structure, broken connection graphs, likely hardcoded secrets, risky HTTP Request settings, and literal references to renamed or deleted nodes.
 
-Run it locally, use it from Node.js, or add it to GitHub Actions before importing or deploying a workflow.
-
+Findings include stable rule codes, JSON paths, severity, and actionable next steps, with text, JSON, and SARIF reporting. Detected secret values are never printed. Run it as a CLI, use its Node.js API, or add it to GitHub Actions.
 <div align="center">
 
 <a href="https://github.com/yehia-official/workflowguard"><img src="https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="WorkflowGuard source"/></a>
