@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./docs/readme/hero-banner.svg" width="100%" alt="Yehia Mohammed — Software Engineer and AI Product Builder. Understand, build, verify, improve."/>
+<img src="./assets/profile-hero.gif" width="100%" alt="Yehia Mohammed — Software Engineer and AI Product Builder."/>
 
 <br/>
 
-<a href="https://yehiaofficial0.vercel.app/">Portfolio</a> ·
-<a href="https://www.linkedin.com/in/yehia-mohammed-1518a1222/">LinkedIn</a> ·
-<a href="mailto:yahiamohammedyup@gmail.com">Email</a>
+<a href="https://yehiaofficial0.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/yehia-mohammed-1518a1222/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:yahiamohammedyup@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
@@ -14,57 +14,189 @@
 <a href="https://www.npmjs.com/package/@yehia-official/workflowguard"><img src="https://img.shields.io/npm/v/@yehia-official/workflowguard?style=flat-square" alt="WorkflowGuard npm version"/></a>
 <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-9C8BFF?style=flat-square" alt="MIT License"/></a>
 
+<br/><br/>
+
+<img src="https://img.shields.io/github/followers/yehia-official?style=flat-square&logo=github&label=FOLLOWERS&color=72E4FF" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/yehia-official?style=flat-square&logo=github&label=STARS&color=9C8BFF" alt="GitHub stars"/>
+<img src="https://komarev.com/ghpvc/?username=yehia-official&style=flat-square&color=263855&label=PROFILE+VIEWS" alt="Profile views"/>
+
 </div>
 
 ---
 
-## Hey, I'm Yehia 👋
+<div align="center">
 
-**Software Engineer · AI Product Builder**
+[ **Who I am** ](#who-i-am)　·　[ **Selected Work** ](#selected-work)　·　[ **Engineering** ](#engineering-milestones)　·　[ **Open Source** ](#open-source-contributions)　·　[ **Toolkit** ](#toolkit)　·　[ **Connect** ](#lets-connect)
 
-I build software products and practical AI-powered tools — from the first idea to implementation, testing, and release.
+</div>
 
-I’m especially interested in developer tools, workflow automation, AI-powered products, and the role of AI in education. I care about making things useful, reliable, and clear to the people who use them.
+## Who I am
 
-## Selected work
+I'm a **Software Engineer and AI Product Builder** focused on turning real problems into useful, dependable software.
 
-A few projects that represent the kind of problems I enjoy working on:
+I enjoy working across the full product lifecycle: understanding the problem, shaping the system, building the application and its data layer, integrating AI where it adds value, and improving the product after it ships.
 
-| Project | What it does | Links |
-|---|---|---|
-| **WorkflowGuard** | A preflight validator for exported n8n workflows. It checks workflow structure, connections, secret exposure, and risky HTTP settings before import or deployment. | [GitHub](https://github.com/yehia-official/workflowguard) · [npm](https://www.npmjs.com/package/@yehia-official/workflowguard) |
-| **ERD Craft** | A visual database schema workspace for designing, reviewing, and sharing data models, with AI-assisted modeling and real-time collaboration. | [GitHub](https://github.com/yehia-official/ERD-Craft) · [Live app](https://erd-craft.vercel.app/) |
-| **AI Creator OS** | A self-hosted n8n workflow that turns research signals into a structured, multi-format content pack and delivery report. | [GitHub](https://github.com/yehia-official/Ai-creator-operating-system) |
-| **Python Prep** | A bilingual Python learning experience with structured lessons, practice, quizzes, and AI-assisted explanations. | [GitHub](https://github.com/yehia-official/Python-Prep) · [Live app](https://python-prep.netlify.app/) |
+My work brings together **software engineering, AI-powered products, developer tools, workflow automation, and technical education**. I'm particularly interested in **AI in Education** and building technology that makes learning more practical and accessible.
 
-You can find more experiments and supporting projects in my [repositories](https://github.com/yehia-official?tab=repositories).
+- **Product engineering** — Full-stack applications, APIs, data modelling, authentication, access control, and product workflows.
+- **AI product building** — Practical LLM-powered features, AI-assisted learning experiences, and automation.
+- **Engineering quality** — Automated tests, input and schema validation, security hardening, CI pipelines, and maintainable documentation.
+- **Learning and community** — Turning technical concepts into structured learning experiences and sharing what I learn.
 
-## Toolkit
+## Engineering milestones
 
-| Area | Tools and technologies |
+Recent work has focused on making products safer, easier to maintain, and more reliable — not just adding features.
+
+| Focus | What changed |
 |---|---|
-| **Languages** | TypeScript, JavaScript, Python, C++ |
-| **Application engineering** | Node.js, React, Next.js, Tailwind CSS |
-| **Data and delivery** | PostgreSQL, Supabase, Firebase, Drizzle ORM, Git, GitHub Actions, Vercel |
-| **AI and automation** | Google Genkit, n8n, LLM APIs |
-
-## How I build
-
-**Understand → Build → Verify → Improve**
-
-I start by understanding the problem, keep the implementation focused, test the important paths, and document the trade-offs. I prefer working software and honest engineering evidence over impressive-looking claims.
-
-## Let's connect
-
-Have a product idea, an engineering opportunity, or a useful problem to solve?
-
-- **Portfolio:** [yehiaofficial0.vercel.app](https://yehiaofficial0.vercel.app/)
-- **LinkedIn:** [Yehia Mohammed](https://www.linkedin.com/in/yehia-mohammed-1518a1222/)
-- **Email:** [yahiamohammedyup@gmail.com](mailto:yahiamohammedyup@gmail.com)
-- **GitHub:** [@yehia-official](https://github.com/yehia-official)
+| **WorkflowGuard security** | Closed a secret-detection blind spot involving hardcoded tokens beside n8n expressions. Added regression coverage that verifies secret values stay redacted. [PR #8](https://github.com/yehia-official/workflowguard/pull/8) |
+| **GENO API reliability** | Fixed timeout handling during response-body reads and aborted fetches, returning the documented `504` response instead of a misleading `502`. Added integration regression tests. [PR #5](https://github.com/yehia-official/geno/pull/5) · [PR #6](https://github.com/yehia-official/geno/pull/6) |
+| **Python Prep input validation** | Added server-side bounds and validation for AI-assisted code and quiz feedback, with editor feedback and regression tests. [PR #8](https://github.com/yehia-official/Python-Prep/pull/8) |
+| **ERD Craft schema workspace** | Expanded the editor with validated schema I/O, schema diffs, migration-safety review, and responsive browser regression coverage. [PR #6](https://github.com/yehia-official/ERD-Craft/pull/6) · [PR #11](https://github.com/yehia-official/ERD-Craft/pull/11) · [PR #14](https://github.com/yehia-official/ERD-Craft/pull/14) · [PR #17](https://github.com/yehia-official/ERD-Craft/pull/17) |
+| **FormPulse server hardening** | Hardened static-file handling against traversal and symlink escapes; added 7 security regression tests and Node.js 22/24 CI. [PR #1](https://github.com/yehia-official/FormPulse/pull/1) |
 
 ---
 
+## Featured open-source tool
+
 <div align="center">
-<sub>Built with curiosity, care, and a commitment to shipping useful things.</sub>
+
+<a href="https://github.com/yehia-official/workflowguard"><img src="https://raw.githubusercontent.com/yehia-official/workflowguard/main/assets/workflowguard-logo.svg" width="96" alt="WorkflowGuard logo"/></a>
+
+# <a href="https://github.com/yehia-official/workflowguard">WorkflowGuard</a>
+
+**n8n Workflow Validator · Node.js CLI · GitHub Action**
+
+</div>
+
+A workflow can be valid JSON and still be unsafe to ship.
+
+**WorkflowGuard** is a lightweight, dependency-free preflight validator for exported n8n workflows. It checks workflow structure and connection graphs, detects likely hardcoded secrets without exposing their values, audits risky HTTP Request settings, and flags literal references to nodes that may have been deleted or renamed.
+
+Run it locally, use it from Node.js, or add it to GitHub Actions before importing or deploying a workflow.
+
+<div align="center">
+
+<a href="https://github.com/yehia-official/workflowguard"><img src="https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="WorkflowGuard source"/></a>
+<a href="https://www.npmjs.com/package/@yehia-official/workflowguard"><img src="https://img.shields.io/npm/v/@yehia-official/workflowguard?style=for-the-badge&logo=npm&logoColor=white" alt="WorkflowGuard on npm"/></a>
+<a href="https://github.com/yehia-official/workflowguard/actions"><img src="https://img.shields.io/badge/CI-GitHub_Actions-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="WorkflowGuard CI"/></a>
+
+```bash
+npm install --global @yehia-official/workflowguard
+```
+
+[Repository](https://github.com/yehia-official/workflowguard) · [npm package](https://www.npmjs.com/package/@yehia-official/workflowguard) · [GitHub Action](https://github.com/yehia-official/workflowguard#github-action)
+
+</div>
+
+## Selected work
+
+A selection of products and engineering work across database design, AI automation, learning technology, and developer tooling. I care about the system behind a product — not only the interface a user sees.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://erd-craft.vercel.app/"><img src="./assets/project-erd-craft.svg" width="100%" alt="ERD Craft — visual database design workspace"/></a>
+
+### ERD Craft
+
+**Visual Database Design & Collaborative Schema Workspace**
+
+A database-design product combining a local-first browser editor with a modern collaborative workspace. It supports validated schema editing, live sync, SQL tooling, schema review, and server-side AI schema proposals.
+
+`Next.js` `React` `TypeScript` `Supabase` `Yjs` `Hocuspocus`
+
+[Explore ERD Craft](https://erd-craft.vercel.app/) · [Source code](https://github.com/yehia-official/ERD-Craft)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/yehia-official/Ai-creator-operating-system"><img src="./assets/project-ai-creator.svg" width="100%" alt="AI Creator Operating System — automated research-to-content workflow"/></a>
+
+### AI Creator Operating System
+
+**Research-to-Content Automation**
+
+A self-hosted n8n workflow that researches content opportunities, ranks them, generates a multi-format content pack, distributes outputs, and reports workflow health.
+
+`n8n` `LLMs` `APIs` `Automation`
+
+[Explore source and architecture](https://github.com/yehia-official/Ai-creator-operating-system)
+
+</td>
+</tr>
+</table>
+
+| Project | What it is | Links |
+|---|---|---|
+| **Python Prep** | A bilingual Python learning experience with structured lessons, interactive quizzes, practice, and AI-assisted explanations and study feedback. | [GitHub](https://github.com/yehia-official/Python-Prep) · [Live demo](https://python-prep.netlify.app/) |
+| **GENO** | A Node.js API boundary for an AI-assisted automation advisor. It keeps the provider credential server-side and validates model output before returning structured automation plans. | [GitHub](https://github.com/yehia-official/geno) |
+| **FormPulse** | A client-intake portal prototype with branded questionnaires, a demo admin dashboard, and a hardened local static server. Demo data only; no production authentication or persistence. | [GitHub](https://github.com/yehia-official/FormPulse) |
+| **AI Agent Developer Roadmap 2026** | A project-based learning path covering LLMs, RAG, agent frameworks, MCP, production concerns, and portfolio work. | [GitHub](https://github.com/yehia-official/Ai-agent-developer-roadmap-2026) |
+
+## Open-source contributions
+
+I also contribute targeted fixes and improvements to projects maintained by other teams. These contributions have been merged into their upstream repositories.
+
+| Project | Contribution |
+|---|---|
+| [Dial Coder](https://github.com/tokenshore/dial-coder) | Added default discovery for both `DIAL.md` and `AGENTS.md`, preserved ordered precedence, and covered the behavior with tests and documentation. [PR #118 — merged](https://github.com/tokenshore/dial-coder/pull/118) |
+| [CartIQ TypeScript SDK](https://github.com/cartiq-ai/cartiq-sdk-ts) | Added smoke tests for the built SDK on Bun and Deno, and documented exactly which runtimes CI verifies. [PR #14 — merged](https://github.com/cartiq-ai/cartiq-sdk-ts/pull/14) |
+
+## Toolkit
+
+<div align="center">
+
+**Languages & Core Engineering**
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,cpp&theme=dark" alt="TypeScript, JavaScript, Python and C++"/>
+
+**Application Engineering**
+
+<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,tailwind,vite&theme=dark" alt="Node.js, React, Next.js, Tailwind CSS and Vite"/>
+
+**Data, Infrastructure & Delivery**
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase,firebase,mongodb,vercel,git,github&theme=dark" alt="PostgreSQL, Supabase, Firebase, MongoDB, Vercel and GitHub"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/AI-Google%20Genkit-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Genkit"/>
+<img src="https://img.shields.io/badge/Automation-n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+<img src="https://img.shields.io/badge/ORM-Drizzle-C5F74F?style=for-the-badge" alt="Drizzle ORM"/>
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=yehia-official&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&bg_color=0B1020&title_color=72E4FF&text_color=C8D4E8&icon_color=9C8BFF" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yehia-official&layout=compact&hide_border=true&bg_color=0B1020&title_color=72E4FF&text_color=C8D4E8" alt="Most used programming languages"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/yehia-official/yehia-official/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution graph animation"/>
+
+</div>
+
+## Let's connect
+
+<div align="center">
+
+**Have a product idea, an AI initiative, or a project worth building?**
+
+I'm always glad to connect with people who care about thoughtful engineering, useful AI, and technology that helps people learn and work better.
+
+<a href="https://yehiaofficial0.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore_my_work-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/yehia-mohammed-1518a1222/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:yahiamohammedyup@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<img src="./docs/readme/footer-wave.svg" width="100%" alt="Yehia Mohammed — building useful things with curiosity and care."/>
+
+<sub>استمتع بالرحلة 🚀</sub>
+
 </div>
